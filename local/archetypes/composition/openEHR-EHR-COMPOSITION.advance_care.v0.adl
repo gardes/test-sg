@@ -1,4 +1,4 @@
-﻿archetype (adl_version=1.4; uid=1e15c54c-f229-47c4-990f-4c35656d7dbc)
+﻿archetype (adl_version=1.4; uid=1d9417b0-2abe-4cb6-b725-eeaa5b493f8b)
 	openEHR-EHR-COMPOSITION.advance_care.v0
 
 concept
@@ -35,18 +35,17 @@ Not to be used to carry archetypes that are related to care plans related to man
 	other_contributors = <>
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Ocean Informatics">
-		["references"] = <"Derived from: <Add reference to original resource here>">
-		["original_namespace"] = <"com.oceaninformatics">
-		["original_publisher"] = <"Ocean Informatics">
-		["custodian_namespace"] = <"com.oceaninformatics">
-		["MD5-CAM-1.0.1"] = <"8D36538030DCFE1D95085A694CFF51AB">
-		["build_uid"] = <"90a7e1e9-de51-482e-a39d-2585f59d860e">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"25A207093B9E4A32A7F2A9463F5D434F">
+		["build_uid"] = <"6fb8d70b-2a61-4dca-957b-665b5cffaba6">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	COMPOSITION[at0000] matches {    -- Advance care plan
+	COMPOSITION[at0000] matches {    -- Advance care
 		category matches {
 			DV_CODED_TEXT[at0001] matches {    -- Coded text
 				defining_code matches {
@@ -55,7 +54,18 @@ definition
 			}
 		}
 		context matches {
-			EVENT_CONTEXT[at0002] matches {*}    -- Event Context
+			EVENT_CONTEXT[at0002] matches {    -- Event Context
+				other_context matches {
+					ITEM_TREE[at0003] matches {    -- Item tree
+						items cardinality matches {0..*; unordered} matches {
+							allow_archetype CLUSTER[at0004] occurrences matches {0..*} matches {    -- Extension
+								include
+									archetype_id/value matches {/.*/}
+							}
+						}
+					}
+				}
+			}
 		}
 	}
 
@@ -74,6 +84,15 @@ ontology
 				["at0002"] = <
 					text = <"Event Context">
 					description = <"">
+				>
+				["at0003"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0004"] = <
+					text = <"Extension">
+					description = <"Additional information required to extend the model with local content or to align with other reference models or formalisms.">
+					comment = <"For example: local information requirements; or additional metadata to align with FHIR.">
 				>
 			>
 		>

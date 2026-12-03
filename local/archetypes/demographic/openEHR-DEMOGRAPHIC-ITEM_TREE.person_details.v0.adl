@@ -1,4 +1,4 @@
-﻿archetype (adl_version=1.4; uid=1d7dc127-8644-4236-8afd-e1d8ea8fb868)
+﻿archetype (adl_version=1.4; uid=ea6a798e-31dc-4889-98c3-d7f28ad7b104)
 	openEHR-DEMOGRAPHIC-ITEM_TREE.person_details.v0
 
 concept
@@ -6,12 +6,29 @@ concept
 language
 	original_language = <[ISO_639-1::en]>
 	translations = <
+		["de"] = <
+			language = <[ISO_639-1::de]>
+			author = <
+				["name"] = <"Darin Leonhardt">
+				["organisation"] = <"PLRI">
+				["email"] = <"leonhardt.darin@mh-hannover.de">
+			>
+			accreditation = <"-">
+		>
 		["pt-br"] = <
 			language = <[ISO_639-1::pt-br]>
 			author = <
 				["name"] = <"Sergio Miranda Freire">
 				["organisation"] = <"Universidade do Estado do Rio de Janeiro - UERJ">
 				["email"] = <"sergio@lampada.uerj.br">
+			>
+		>
+		["el"] = <
+			language = <[ISO_639-1::el]>
+			author = <
+				["name"] = <"Erasmia Partafylla">
+				["organisation"] = <"Sigmasoft">
+				["email"] = <"c.partafylla@sigmasoft.gr">
 			>
 		>
 		["es-py"] = <
@@ -30,13 +47,28 @@ description
 		["date"] = <"2009-05-22">
 	>
 	details = <
+		["de"] = <
+			language = <[ISO_639-1::de]>
+			purpose = <"Zur Darstellung der demographischen Daten einer Person wie Geburtsdaten, Sterbedaten, Geschlecht, Familienstand, ethnische Gruppe und biometrischer Identifikator.">
+			use = <"Der Archetyp wird im demographischen Bereich zur Erfassung der demografischen Daten einer Person verwendet.">
+			keywords = <"demographischer Bereich", "demographische Daten der Person">
+			misuse = <"">
+			copyright = <"© openEHR Foundation">
+		>
 		["pt-br"] = <
 			language = <[ISO_639-1::pt-br]>
 			purpose = <"Representação de dados demográficos de uma pessoa, tais como dados do nascimento, do óbito, sexo, estado civil, grupo étnico e identificador biométrico">
 			use = <"Usado em serviço demográficos para coletar os dados demográficos de uma pessoa">
 			keywords = <"serviço demográfico", "dados demográficos de uma pessoa">
 			misuse = <"">
-			copyright = <"© openEHR Foundation Ocean">
+			copyright = <"© openEHR Foundation">
+		>
+		["el"] = <
+			language = <[ISO_639-1::el]>
+			purpose = <"Αναπαράσταση δημογραφικών δεδομένων ενός ατόμου, όπως δεδομένα γέννησης, δεδομένα θανάτου, φύλο, οικογενειακή κατάσταση, εθνοτική ομάδα και βιομετρικά αναγνωριστικά στοιχεία">
+			use = <"Χρησιμοποιείται σε δημογραφικές υπηρεσίες για τη συλλογή δημογραφικών δεδομένων ενός ατόμου">
+			keywords = <"Δημογραφική Υπηρεσία", "δημογραφικά στοιχεία ατόμου">
+			misuse = <"">
 		>
 		["en"] = <
 			language = <[ISO_639-1::en]>
@@ -44,7 +76,7 @@ description
 			use = <"Used in demographic service to collect a person's demographic data">
 			keywords = <"demographic service", "person's demographic data">
 			misuse = <"">
-			copyright = <"© openEHR Foundation Ocean">
+			copyright = <"© openEHR Foundation">
 		>
 		["es-py"] = <
 			language = <[ISO_639-1::es-py]>
@@ -52,18 +84,18 @@ description
 			use = <"Utilizado en servicios demográficos para recolectar los datos demográficos de una persona.">
 			keywords = <"servicio demográfico", "datos demográficos de una persona">
 			misuse = <"">
-			copyright = <"© openEHR Foundation Ocean">
+			copyright = <"© openEHR Foundation">
 		>
 	>
 	lifecycle_state = <"in_development">
 	other_contributors = <"Rigoleta Dutra, Ministry of Defense, Brazil (openEHR Editor)", "Sergio Freire, State University of Rio de Janeiro, Brazil (openEHR Editor)", "Ian McNicoll, freshEHR Clinical Informatics, United Kingdom (openEHR Editor)">
 	other_details = <
-		["custodian_organisation"] = <"Ocean Informatics">
-		["references"] = <"MM">
-		["original_namespace"] = <"com.oceaninformatics">
-		["original_publisher"] = <"Ocean Informatics">
-		["custodian_namespace"] = <"com.oceaninformatics">
-		["build_uid"] = <"89ae3a3d-7a87-4d74-a8a5-bd0f17970d1f">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["build_uid"] = <"84839535-c2d8-45e9-8284-64b345360ceb">
 		["revision"] = <"0.0.1-alpha">
 	>
 
@@ -1048,6 +1080,486 @@ ontology
 				>
 			>
 		>
+		["de"] = <
+			items = <
+				["at0000"] = <
+					text = <"Personendaten">
+					description = <"Demographische Daten über eine Person wie Geburtsdaten, Sterbedaten, Geschlecht, Familienstand, ethnische Gruppe und biometrische Identifikatoren.">
+				>
+				["at0001"] = <
+					text = <"Angaben zur Geburt">
+					description = <"Demographische Daten zur Geburt.">
+				>
+				["at0002"] = <
+					text = <"Angaben zum Tod">
+					description = <"Demographische Daten zum Tod">
+				>
+				["at0004"] = <
+					text = <"Biometrischer Identifikator">
+					description = <"Biometrischer Identifikator einer Person.">
+				>
+				["at0005"] = <
+					text = <"Sonstige Personenkennzeichen">
+					description = <"Sonstige Personenkennzeichen: Personalausweis, Führerschein, etc..">
+				>
+				["at0006"] = <
+					text = <"Länderspezifische Daten zur Geburt">
+					description = <"Zusätzliche länderspezifische Geburtsdaten.">
+				>
+				["at0010"] = <
+					text = <"Geburtsdatum">
+					description = <"Das Geburtsdatum einer Person.">
+				>
+				["at0011"] = <
+					text = <"Indikator für Geburtsdatum (Follow-up)">
+					description = <"Markierung, welche anzeigt, wann das aktuelle Geburtsdatum verfolgt werden muss, um ein genaueres Datum zu erhalten.">
+				>
+				["at0012"] = <
+					text = <"Geburtsland">
+					description = <"Das Land, in dem eine Person geboren wurde.">
+				>
+				["at0013"] = <
+					text = <"Staat/Gebiet/Provinz">
+					description = <"Staat/Gebiet/Provinz, in dem die Person geboren wurde.">
+				>
+				["at0014"] = <
+					text = <"Stadt/Gemeinde/Ortschaft">
+					description = <"Die Stadt/der Ort, in der/dem die Person geboren wurde.">
+				>
+				["at0015"] = <
+					text = <"Geburtenhäufigkeit">
+					description = <"Ein Indikator für Mehrlingsgeburten, der die Anzahl der Geburten, die aus einer einzigen Schwangerschaft resultieren, angibt.">
+				>
+				["at0016"] = <
+					text = <"Geburtsfolge">
+					description = <"Die sequentielle Reihenfolge der Person bei einer Mehrlingsgeburt, unabhängig von Lebend- oder Totgeburt.">
+				>
+				["at0017"] = <
+					text = <"Geschlecht">
+					description = <"Das Geschlecht der Person.">
+				>
+				["at0018"] = <
+					text = <"Standesamt">
+					description = <"Standesamt, das die Geburtsurkunde ausgestellt hat.">
+				>
+				["at0021"] = <
+					text = <"Todesdatum">
+					description = <"Das Todesdatum einer Person">
+				>
+				["at0022"] = <
+					text = <"Meldestelle">
+					description = <"Gibt die Informationsquelle über den Tod eines Pflegebedürftigen an. Dieses Feld gibt einen Hinweis auf die Zuverlässigkeit der Informationen.">
+				>
+				["at0023"] = <
+					text = <"Land">
+					description = <"Das Land, in dem eine Person gestorben ist.">
+				>
+				["at0024"] = <
+					text = <"Land/Gebiet/Provinz">
+					description = <"Land/Gebiet/Provinz, in dem eine Person gestorben ist.">
+				>
+				["at0025"] = <
+					text = <"Stadt/Gemeinde/Ortschaft">
+					description = <"Die Stadt/der Ort, in der/dem eine Person gestorben ist.">
+				>
+				["at0026"] = <
+					text = <"Sterbeurkundennummer">
+					description = <"Die Nummer der Sterbeurkunde.">
+				>
+				["at0031"] = <
+					text = <"Geschlecht">
+					description = <"Das Geschlecht der Person.">
+				>
+				["at0032"] = <
+					text = <"Familienname der Mutter">
+					description = <"Ursprünglicher Familienname der Mutter">
+				>
+				["at0033"] = <
+					text = <"Familienstand">
+					description = <"Familienstand.">
+				>
+				["at0034"] = <
+					text = <"Ethnische Hintergrund">
+					description = <"Ethnischer Hintergrund der Person.">
+				>
+				["at0035"] = <
+					text = <"Anmerkung zur Identifikation">
+					description = <"Anmerkungen, die für eine Personenregistrierung aufgezeichnet werden, um zwischen zwei oder mehreren Personen mit denselben oder ähnlichen demografischen Informationen zu unterscheiden.">
+				>
+				["at0041"] = <
+					text = <"Art des biometrischen Merkmals">
+					description = <"Identifizierung der Art des biometrischen Identifikators, der durch diesen Datensatz beschrieben wird.">
+				>
+				["at0042"] = <
+					text = <"Vorlage für biometrische Daten">
+					description = <"Das Format für ein BIR, das vollständig durch einen CBEFF-Patron definiert ist.">
+				>
+				["at0043"] = <
+					text = <"Qualität der biometrischen Datenerfassung">
+					description = <"Ein numerischer Indikator für die Qualität des biometrischen Objekts.">
+				>
+				["at0044"] = <
+					text = <"Biometrische Erstellungsbehörde">
+					description = <"Dies zeigt die Organisation an, die das biometrische Merkmal erstellt hat.">
+				>
+				["at0045"] = <
+					text = <"Standort des biometrischen Identifikators">
+					description = <"Wenn die biometrischen Daten mehrere alternative Optionen darstellen könnten, sollte der spezifische Standort identifiziert werden. Wenn die Biometrie mehr als einen darstellt, sollten mehrere Standorte angegeben werden.">
+				>
+				["at0046"] = <
+					text = <"Biometrische Geräteidentifikation">
+					description = <"Eine einem biometrischen Produkt zugewiesene Kennung, die das biometrische Produkt innerhalb der biometrischen Produkte, denen von einem Eigentümer des biometrischen Produkts eine Kennung zugewiesen wurde, eindeutig identifiziert.">
+				>
+				["at0047"] = <
+					text = <"Biometrische Version">
+					description = <"Version des Prozesses, der zur Erstellung dieser Biometrie verwendet wird. Dies bezieht sich auf die verwendete Software und nicht auf die Gerätespezifikation. Abstrakte(r) Wert(e), definiert durch die Benutzerformatspezifikation, die eine Version des Benutzerformats identifizieren.">
+				>
+				["at0048"] = <
+					text = <"Biometrisches Erstellungsdatum">
+					description = <"Das Datum, an dem der biometrische Identifikator erstellt wurde.">
+				>
+				["at0220"] = <
+					text = <"Register">
+					description = <"Geben Sie an, dass es sich bei der Benachrichtigungsquelle um ein Register handelt.">
+				>
+				["at0221"] = <
+					text = <"Gesundheitsdienstleister">
+					description = <"Geben Sie an, dass die Benachrichtigungsquelle ein Gesundheitsdienstleister ist.">
+				>
+				["at0222"] = <
+					text = <"Verwandter">
+					description = <"Geben Sie an, dass es sich bei der Benachrichtigungsquelle um einen Verwandten handelt">
+				>
+				["at0223"] = <
+					text = <"Sonstige">
+					description = <"Geben Sie an, dass es sich bei der Benachrichtigungsquelle um eine andere Quelle handelt.">
+				>
+				["at0224"] = <
+					text = <"Unbekannt">
+					description = <"Geben Sie an, dass die Benachrichtigungsquelle unbekannt ist.">
+				>
+				["at0310"] = <
+					text = <"Männlich">
+					description = <"Männlich.">
+				>
+				["at0311"] = <
+					text = <"Weiblich">
+					description = <"Weiblich.">
+				>
+				["at0312"] = <
+					text = <"Intersex oder unbestimmt">
+					description = <"Wird in der Regel für Babys verwendet, deren Geschlecht aus welchen Gründen auch immer nicht bestimmt wurde, sollte im Allgemeinen nicht auf den vom Befragten ausgefüllten Datenerhebungsformularen verwendet werden und nur dann, wenn die Person oder der Befragte freiwillig angibt, dass die Person intersexuell ist, oder wenn während des Erhebungsprozesses auf andere Weise deutlich wird, dass die Person weder männlich noch weiblich ist.">
+				>
+				["at0313"] = <
+					text = <"Nicht angegeben/unzureichend beschrieben">
+					description = <"Darf nicht auf primären Erfassungsformularen verwendet werden. Es dient hauptsächlich zur Verwendung in administrativen Sammlungen, wenn Daten aus Datensätzen übertragen werden, in denen das Element nicht gesammelt wurde.">
+				>
+				["at0410"] = <
+					text = <"Fingerabdruck-gerollt">
+					description = <"Fingerabdruck-gerollt.">
+				>
+				["at0411"] = <
+					text = <"Fingerabdruck-flach">
+					description = <"Fingerabdruck-flach.">
+				>
+				["at0412"] = <
+					text = <"Gesichtsmerkmale">
+					description = <"Gesichtsmerkmale.">
+				>
+				["at0413"] = <
+					text = <"Stimme">
+					description = <"Stimme.">
+				>
+				["at0414"] = <
+					text = <"Iris">
+					description = <"Iris.">
+				>
+				["at0415"] = <
+					text = <"Netzhaut">
+					description = <"Netzhaut.">
+				>
+				["at0416"] = <
+					text = <"Handgeometrie">
+					description = <"Handgeometrie.">
+				>
+				["at0417"] = <
+					text = <"Dynamik der Unterschrift">
+					description = <"Dynamik der Unterschrift.">
+				>
+				["at0418"] = <
+					text = <"Dynamik der Tastenanschläge">
+					description = <"Dynamik der Tastenanschläge.">
+				>
+				["at0419"] = <
+					text = <"Lippenbewegung">
+					description = <"Lippenbewegung.">
+				>
+				["at0420"] = <
+					text = <"Wärmebild des Gesichts">
+					description = <"Wärmebild des Gesichts.">
+				>
+				["at0421"] = <
+					text = <"Wärmebild der Hand">
+					description = <"Wärmebild der Hand.">
+				>
+				["at0422"] = <
+					text = <"Gangart">
+					description = <"Gangart.">
+				>
+				["at0423"] = <
+					text = <"Blutgruppe (einschließlich Rhesusfaktor)">
+					description = <"Blutgruppe (einschließlich Rhesusfaktor).">
+				>
+				["at0424"] = <
+					text = <"DNA">
+					description = <"DNA.">
+				>
+				["at0425"] = <
+					text = <"Unbekannt">
+					description = <"Unbekannt.">
+				>
+			>
+		>
+		["el"] = <
+			items = <
+				["at0000"] = <
+					text = <"Δημογραφικά δεδομένα">
+					description = <"Δημογραφικά δεδομένα σχετικά με ένα άτομο, όπως δεδομένα γέννησης, δεδομένα θανάτου, φύλο, οικογενειακή κατάσταση, εθνοτική ομάδα και βιομετρικά αναγνωριστικά στοιχεία">
+				>
+				["at0001"] = <
+					text = <"Δεδομένα γέννσης">
+					description = <"Δημογραφικά στοιχεία γεννήσεων">
+				>
+				["at0002"] = <
+					text = <"Δημογραφικά στοιχεία θανάτου">
+					description = <"Δημογραφικά στοιχεία θανάτου">
+				>
+				["at0004"] = <
+					text = <"Βιομετρικοί δείκτες">
+					description = <"Βιομετρικά αναγνωριστικά στοιχεία ενός προσώπου">
+				>
+				["at0005"] = <
+					text = <"Αναγνωριστικά άλλων προσώπων">
+					description = <"Άλλα αναγνωριστικά προσώπου: δελτία ταυτότητας, άδεια οδήγησης κ. λπ.">
+				>
+				["at0006"] = <
+					text = <"Δεδομένα γεννήσεων ανά χώρα">
+					description = <"Πρόσθετα δεδομένα γεννήσεων που αφορούν συγκεκριμένες χώρες">
+				>
+				["at0010"] = <
+					text = <"Ημερομηνία γέννσης">
+					description = <"Η ημερομηνία γέννησης ενός ατόμου">
+				>
+				["at0011"] = <
+					text = <"Δείκτης παρακολούθησης ημερομηνίας γέννησης">
+					description = <"Σημαία που υποδεικνύει πότε η τρέχουσα ημερομηνία γέννησης απαιτεί παρακολούθηση για τη λήψη ακριβέστερης ημερομηνίας">
+				>
+				["at0012"] = <
+					text = <"Χώρα γέννσης">
+					description = <"Η χώρα στην οποία γεννήθηκε ένα άτομο">
+				>
+				["at0013"] = <
+					text = <"Κράτος / Περιοχή / Επαρχία">
+					description = <"Το Κράτος / Περιοχή / Επαρχία όπου γεννήθηκε το άτομο">
+				>
+				["at0014"] = <
+					text = <"Πόλη / Κωμόπολη / τοποθεσία">
+					description = <"Η Πόλη / Κωμόπολη / τοποθεσία στη οποία γεννήθηκε ένα άτομο">
+				>
+				["at0015"] = <
+					text = <"Δείκτης γεννήσεων">
+					description = <"Ένας δείκτης πολλαπλών γεννήσεων, που δείχνει τον συνολικό αριθμό γεννήσεων που προκύπτουν από μία μόνο εγκυμοσύνη">
+				>
+				["at0016"] = <
+					text = <"Σειρά γεννήσεως">
+					description = <"Η διαδοχική σειρά αυτού του ατόμου σε πολλαπλή γέννηση ανεξάρτητα από τη ζωντανή ή τη νεκρή γέννηση">
+				>
+				["at0017"] = <
+					text = <"Φύλο">
+					description = <"Το φύλο του υποκειμένου.">
+				>
+				["at0018"] = <
+					text = <"Ληξιαρχείο">
+					description = <"Ληξιαρχείο που εξέδωσε το πιστοποιητικό γέννησης">
+				>
+				["at0021"] = <
+					text = <"Ημερομηνία θανάτου">
+					description = <"Η ημερομηνία θανάτου ενός ατόμου">
+				>
+				["at0022"] = <
+					text = <"Πηγή πληροφόρησης">
+					description = <"Υποδεικνύει την πηγή πληροφοριών σχετικά με το θάνατο ενός ατόμου φροντίδας. Το πεδίο αυτό παρέχει ένδειξη της βεβαιότητας των πληροφοριών">
+				>
+				["at0023"] = <
+					text = <"Χώρα">
+					description = <"Η χώρα όπου ένα άτομο πέθανε">
+				>
+				["at0024"] = <
+					text = <"Νομός /Περιοχή / Επαρχία">
+					description = <"Το Νομός /Περιοχή / Επαρχία όπου ένα άτομο πέθανε">
+				>
+				["at0025"] = <
+					text = <"Πόλη / Κωμόπολη / τοποθεσία">
+					description = <"Η Πόλη / Κωμόπολη / τοποθεσία όπου ένα άτομο πέθανε">
+				>
+				["at0026"] = <
+					text = <"Αριθμός πιστοποιητικού θανάτου">
+					description = <"Ο αριθμός του πιστοποιητικού θανάτου">
+				>
+				["at0031"] = <
+					text = <"Φύλο">
+					description = <"Φύλο του ατόμου">
+				>
+				["at0032"] = <
+					text = <"Οκογενειακό όνομα Μητέρας">
+					description = <"Οκογενειακό όνομα Μητέρας">
+				>
+				["at0033"] = <
+					text = <"Οικογενειακή κατάσταση">
+					description = <"Οικογενειακή κατάσταση">
+				>
+				["at0034"] = <
+					text = <"Υπηκοότητα">
+					description = <"Η Υπηκοότητα ενός ατόμου">
+				>
+				["at0035"] = <
+					text = <"Σχόλιο ταυτοποίησης">
+					description = <"Σχόλια που καταγράφονται για την εγγραφή ενός ατόμου για τη διάκριση μεταξύ δύο ή περισσότερων ατόμων με τα ίδια ή παρόμοια δημογραφικά στοιχεία">
+				>
+				["at0041"] = <
+					text = <"Τύπος βιομετρικού αναγνωριστικού">
+					description = <"Προσδιορισμός του τύπου βιομετρικών αναγνωριστικών στοιχείων που περιγράφονται σε αυτό το σύνολο δεδομένων">
+				>
+				["at0042"] = <
+					text = <"Υπόδειγμα βιομετρικών δεδομένων">
+					description = <"Υπόδειγμα βιομετρικών δεδομένων">
+				>
+				["at0043"] = <
+					text = <"Βιομετρική ποιότητα εγγραφής">
+					description = <"Βιομετρική ποιότητα εγγραφής">
+				>
+				["at0044"] = <
+					text = <"Αρχή δημιουργίας βιομετρικών στοιχείων">
+					description = <"Αρχή δημιουργίας βιομετρικών στοιχείων">
+				>
+				["at0045"] = <
+					text = <"Θέση του βιομετρικού αναγνωριστικού στοιχείου">
+					description = <"Όταν τα βιομετρικά στοιχεία θα μπορούσαν να αντιπροσωπεύουν διάφορες εναλλακτικές επιλογές, θα πρέπει να προσδιορίζεται η συγκεκριμένη τοποθεσία. Εάν το βιομετρικό στοιχείο αντιπροσωπεύει περισσότερες από μία, θα πρέπει να αναφέρονται πολλαπλές τοποθεσίες">
+				>
+				["at0046"] = <
+					text = <"Ταυτοποίηση βιομετρικού ιατροτεχνολογικού προϊόντος">
+					description = <"Αναγνωριστικό που αποδίδεται σε βιομετρικό προϊόν και ταυτοποιεί με σαφήνεια το βιομετρικό προϊόν εντός των βιομετρικών προϊόντων στα οποία έχει εκχωρηθεί αναγνωριστικός κωδικός από κάτοχο βιομετρικού προϊόντος">
+				>
+				["at0047"] = <
+					text = <"Βιομετρική έκδοση">
+					description = <"Έκδοση της διαδικασίας που χρησιμοποιείται για την παραγωγή αυτού του βιομετρικού στοιχείου. Αυτό σχετίζεται με το λογισμικό που χρησιμοποιείται και όχι με τις προδιαγραφές της συσκευής. Αφηρημένες τιμές που ορίζονται από την προδιαγραφή μορφής προστάτη που προσδιορίζουν μια έκδοση της μορφής προστάτη">
+				>
+				["at0048"] = <
+					text = <"Βιομετρική ημερομηνία δημιουργίας">
+					description = <"Η ημερομηνία κατά την οποία δημιουργήθηκε το βιομετρικό αναγνωριστικό στοιχείο">
+				>
+				["at0220"] = <
+					text = <"Ληξιαρχείο">
+					description = <"Υποδείξτε ότι η προέλευση ειδοποίησης είναι ένα μητρώο">
+				>
+				["at0221"] = <
+					text = <"Πάροχος υγειονομικής περίθαλψης">
+					description = <"Υποδείξτε ότι η πηγή ειδοποίησης είναι πάροχος υγειονομικής περίθαλψης">
+				>
+				["at0222"] = <
+					text = <"Συγγενική σχέση">
+					description = <"Υποδείξτε ότι η πηγή ειδοποίησης είναι σχετική">
+				>
+				["at0223"] = <
+					text = <"Άλλο">
+					description = <"Υποδείξτε ότι η πηγή ειδοποίησης είναι άλλη πηγή">
+				>
+				["at0224"] = <
+					text = <"Άγνωστο">
+					description = <"Υποδείξτε ότι η πηγή ειδοποίησης είναι άγνωστη">
+				>
+				["at0310"] = <
+					text = <"Αρσενικό">
+					description = <"Αρσενικό">
+				>
+				["at0311"] = <
+					text = <"Θυληκό">
+					description = <"Θυληκό">
+				>
+				["at0312"] = <
+					text = <"Intersex ή απροσδιόριστος">
+					description = <"χρησιμοποιείται συνήθως για βρέφη για τα οποία το φύλο δεν έχει προσδιοριστεί για οποιονδήποτε λόγο, δεν θα πρέπει γενικά να χρησιμοποιείται σε έντυπα συλλογής δεδομένων που συμπληρώνονται από τον ερωτώμενο και θα πρέπει να χρησιμοποιείται μόνο εάν το πρόσωπο ή ο ερωτώμενος δηλώνει εθελοντικά ότι το άτομο είναι ίντερσεξ ή όταν καθίσταται σαφές με άλλο τρόπο κατά τη διαδικασία συλλογής ότι το άτομο δεν είναι ούτε άνδρας ούτε γυναίκα">
+				>
+				["at0313"] = <
+					text = <"Δεν δηλώθηκε/περιγράφηκε ανεπαρκώς">
+					description = <"Δεν πρέπει να χρησιμοποιείται σε πρωτογενή έντυπα συλλογής. Προορίζεται κυρίως για χρήση σε διοικητικές συλλογές κατά τη μεταφορά δεδομένων από σύνολα δεδομένων όπου το στοιχείο δεν έχει συλλεχθεί.">
+				>
+				["at0410"] = <
+					text = <"Δακτυλικό αποτύπωμα">
+					description = <"Δακτυλικό αποτύπωμα">
+				>
+				["at0411"] = <
+					text = <"Δακτυλικό αποτύπωμα—επίπεδο">
+					description = <"Δακτυλικό αποτύπωμα—επίπεδο">
+				>
+				["at0412"] = <
+					text = <"Χαρακτηριστικά προσώπου">
+					description = <"Χαρακτηριστικά προσώπου">
+				>
+				["at0413"] = <
+					text = <"Φωνή">
+					description = <"Φωνή">
+				>
+				["at0414"] = <
+					text = <"Ίριδα ματιού">
+					description = <"Ίριδα ματιού">
+				>
+				["at0415"] = <
+					text = <"Αμφιβληστροειδής">
+					description = <"Αμφιβληστροειδής">
+				>
+				["at0416"] = <
+					text = <"Γεωμετρία χεριών">
+					description = <"Γεωμετρία χεριών">
+				>
+				["at0417"] = <
+					text = <"Δυναμική υπογραφής">
+					description = <"Δυναμική υπογραφής">
+				>
+				["at0418"] = <
+					text = <"Δυναμική πληκτρολόγησης">
+					description = <"Δυναμική πληκτρολόγησης">
+				>
+				["at0419"] = <
+					text = <"Κινησιολογία χείλους">
+					description = <"Κινησιολογία χείλους">
+				>
+				["at0420"] = <
+					text = <"Θερμική απεικόνιση προσώπου">
+					description = <"Θερμική απεικόνιση προσώπου">
+				>
+				["at0421"] = <
+					text = <"Θερμική απεικόνιση χεριού">
+					description = <"Θερμική απεικόνιση χεριού">
+				>
+				["at0422"] = <
+					text = <"Βάδισμα">
+					description = <"Βάδισμα">
+				>
+				["at0423"] = <
+					text = <"Ομάδα αίματος (συμπεριλαμβανομένου του παράγοντα rh)">
+					description = <"Ομάδα αίματος (συμπεριλαμβανομένου του παράγοντα rh)">
+				>
+				["at0424"] = <
+					text = <"DNA">
+					description = <"DNA">
+				>
+				["at0425"] = <
+					text = <"Άγνωστο">
+					description = <"Άγνωστο">
+				>
+			>
+		>
 	>
 	constraint_definitions = <
 		["pt-br"] = <
@@ -1155,6 +1667,78 @@ ontology
 				["ac0008"] = <
 					text = <"Localización de objetos biométricos">
 					description = <"código válido para la localización de identificadores biométricos">
+				>
+			>
+		>
+		["de"] = <
+			items = <
+				["ac0001"] = <
+					text = <"Länderkennzeichen">
+					description = <"Gültige Kennzeichnungen für Länder.">
+				>
+				["ac0002"] = <
+					text = <"Staatliche Codes">
+					description = <"Gültige Codes für Staat/Gebiet/Provinz.">
+				>
+				["ac0003"] = <
+					text = <"Städte Codes">
+					description = <"Gültige Codes für Stadt/Gemeinde/Ortschaft.">
+				>
+				["ac0004"] = <
+					text = <"Codes für die Geburtenhäufigkeit">
+					description = <"Gültige Codes für die Geburtenhäufigkeit.">
+				>
+				["ac0005"] = <
+					text = <"Codes für die Geburtsreihenfolge">
+					description = <"Gültige Codes für die Geburtsreihenfolge">
+				>
+				["ac0006"] = <
+					text = <"Codes für den Familienstand">
+					description = <"Gültige Codes für den Familienstand.">
+				>
+				["ac0007"] = <
+					text = <"Codes für den ethnischen Hintergrund">
+					description = <"Gültige Codes für den ethnischen Hintergrund.">
+				>
+				["ac0008"] = <
+					text = <"Lokalisierungscode">
+					description = <"Gültige Codes für die biometrische Lokalisierung.">
+				>
+			>
+		>
+		["el"] = <
+			items = <
+				["ac0001"] = <
+					text = <"Κωδικοί χώρας">
+					description = <"Έγκυροι κωδικοί για χώρες">
+				>
+				["ac0002"] = <
+					text = <"Κωδικοί κρατών">
+					description = <"Έγκυροι κωδικοί για πολιτεία/επικράτεια/επαρχία">
+				>
+				["ac0003"] = <
+					text = <"Κωδικοί πόλεων">
+					description = <"Έγκυροι κωδικοί για πόλη/κωμόπολη/τοποθεσία">
+				>
+				["ac0004"] = <
+					text = <"Κωδικός αριθμού γεννήσεων">
+					description = <"Κωδικός αριθμού γεννήσεων">
+				>
+				["ac0005"] = <
+					text = <"Κωδικοί σειράς γέννησης">
+					description = <"*valid codes for birth order(en)">
+				>
+				["ac0006"] = <
+					text = <"Κωδικοί οικογενειακής κατάστασης">
+					description = <"*Valid codes for marital status(en)">
+				>
+				["ac0007"] = <
+					text = <"Κωδικοί Υπηκοότητας">
+					description = <"*Valid codes for ethnic background(en)">
+				>
+				["ac0008"] = <
+					text = <"Κωδικός εντοπισμού">
+					description = <"*Valid codes for the biometric localization(en)">
 				>
 			>
 		>

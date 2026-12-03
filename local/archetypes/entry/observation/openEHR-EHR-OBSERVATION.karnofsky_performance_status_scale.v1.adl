@@ -1,4 +1,4 @@
-﻿archetype (adl_version=1.4; uid=05147f5a-9282-45de-8665-3efccf82aba0)
+﻿archetype (adl_version=1.4; uid=2ba05447-b01d-4a7e-b891-787e71093252)
 	openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1
 
 concept
@@ -52,7 +52,6 @@ description
 Obwohl in diesem Archetyp auf die Originalarbeit von Karnofsky et al. aus dem Jahr 1949 verwiesen wird, war es nicht möglich, eine Nachbildung zu erhalten, um den ursprünglichen Inhalt sicherzustellen. Dieser Archetyp wurde jedoch so konzipiert, dass er eher die praktische Verwendung den Karnofsky-Index als ein akademisches Konstrukt widerspiegelt, und der aktuelle Wortlaut spiegelt Beschreibungen wider, die in den anderen Referenzen allgemein verwendet werden.">
 			keywords = <"KPS", "Bewertung", "funktionell", "Leistung", "Onkologie", "Krebs", "Karnofsky", "Status", "Qualität", "Skala", "Score", "Index">
 			misuse = <"Darf nicht verwendet werden, um Variationen der Karnofsky-Performance Status-Skala darzustellen, wie z. B. der Thorne-modified Karnofsky-Performance Status (TKPS) oder der Australian-modified Karnofsky-Performance Status (AKPS). Verwenden Sie dazu zweckspezifische Archetypen.">
-			copyright = <"© openEHR Foundation">
 		>
 		["pt"] = <
 			language = <[ISO_639-1::pt]>
@@ -62,7 +61,6 @@ Obwohl in diesem Archetyp auf die Originalarbeit von Karnofsky et al. aus dem Ja
 While the original 1949 paper by Karnofsky et al is referenced in this archetype, it has not been possible to obtain a copy to verify the original content. However, this archetype has been designed to reflect the practical use of Karnofsky Performance Status scale rather than an academic construct, and and the current wording reflects descriptions found in common use within the other references. (en)">
 			keywords = <"*KPS (en)", "*assessment (en)", "*functional (en)", "*performance (en)", "*oncology (en)", "*cancer (en)", "*Karnofsky (en)", "*status (en)", "*quality (en)", "*score (en)", "*index (en)">
 			misuse = <"*Not to be used to record variations of the KPS scale, such as the Thorne-modified Karnofsky (TKPS) or the Australia-modified Karnofsky (AKPS). Use purpose-specific archetypes for this purpose. (en)">
-			copyright = <"© openEHR Foundation">
 		>
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
@@ -72,7 +70,6 @@ While the original 1949 paper by Karnofsky et al is referenced in this archetype
 Selv om den originale artikkelen av Karnofsky et al fra 1949 er referert i denne arketypen, har det ikke vært mulig å finne en kopi av originalartikkelen for å verifisere innholdet opp mot den. Denne arketypen har derfor blitt utarbeidet for å reflektere den praktiske bruken av Karnofsky Performance Status scale, i stedet for å være en ren akademisk konstruksjon. Ordlyden er derfor basert på beskrivelser som er funnet i de andre referansene og som er i praktisk bruk.">
 			keywords = <"KPS", "vurdering", "funksjonell", "funksjon", "onkologi", "kreft", "Karnofsky", "status", "ytelse", "aktivitet", "palliativ", "skår", "indeks">
 			misuse = <"Brukes ikke til å registrere variasjoner av KPS skala, slik som Thorne-modifisert Karnofsky (TKPS) eller Australia-modifisert Karnofsky (AKPS). Bruk formålsspesifikke arketyper til dette formålet.">
-			copyright = <"© openEHR Foundation">
 		>
 		["en"] = <
 			language = <[ISO_639-1::en]>
@@ -92,17 +89,14 @@ While the original 1949 paper by Karnofsky et al is referenced in this archetype
 Hoewel de originele publicatie van Karnofsky er al. uit 1949 als referentie is opgegeven in dit archetype, bleek het niet mogelijk dit origineel te verkrijgen ter verificatie van de originele inhoud. Echter is dit archetype ontwikkeld voor het praktisch gebruik van de KPS in plaats van een academische bron te zijn en de huidige verwoording geeft de beschrijvingen weer zoals gevonden in de andere referenties.">
 			keywords = <"KPS", "Meetinstrument", "Functioneel", "Prestatie", "Oncologie", "Kanker", "Karnofsky", "Status", "Kwaliteit", "Score", "Index">
 			misuse = <"Niet te gebruiken voor het vastleggen van variaties op de KPS schaal, zoals de Thorne-modified Karnofosky (TKPS) of de Australië aangepaste Karnofsky (AKPS). Gebruik archetypes die speciaal daarvoor ontwikkeld zijn.">
-			copyright = <"© openEHR Foundation">
 		>
 	>
 	lifecycle_state = <"published">
 	other_contributors = <"Nuno Abreu, Oporto Hospital Center, Portugal", "Vebjørn Arntzen, Oslo University Hospital, Norway (openEHR Editor)", "Astrid Askeland, Dips AS, Norway", "Silje Ljosland Bakke, Helse Vest IKT AS, Norway (openEHR Editor)", "Kashmira Bhake, Karkinos Healthcare, India", "SB Bhattacharyya, Bhattacharyyas Clinical Records Research & Informatics LLP, India", "Samanta Dallagnese, Prontmed, Brazil", "Are Edvardsen, SKDE, Helse Nord RHF, Norway", "Mikkel Johan Gaup Grønmo, Regional forvaltning EPJ, Helse Nord, Norway (openEHR Editor)", "Joost Holslag, Nedap, Netherlands", "Evelyn Hovenga, EJSH Consulting, Australia", "Anjali Kulkarni, Karkinos, India", "Kanika Kuwelker, Helse Vest IKT, Norway (Nasjonal IKT redaktør)", "Siri Laronningen, Kreftregisteret, Norway", "Liv Laugen, ​Oslo University Hospital, Norway, Norway (openEHR Editor)", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Mikael Nyström, Cambio Healthcare Systems AB, Sweden", "Bjørn Næss, DIPS ASA, Norway", "Jussara Rotzsch, Hospital Alemão Oswaldo Cruz, Brazil", "Syeeda S Farruque, Cambio Healthcare Systems", "Alexandra Saraiva Leao, Sweden", "Natalia Strauch, Medizinische Hochschule Hannover, Germany", "Norwegian Review Summary, Norwegian Public Hospitals, Norway", "John Tore Valand, Helse Bergen, Norway (openEHR Editor)", "Marit Alice Venheim, Helse Vest IKT, Norway (openEHR Editor)", "Ina Wille, Helse-Vest RHF, Norway">
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Ocean Informatics">
-		["references"] = <"Derived from: <Add reference to original resource here>
-
-Abernethy AP, Shelby-James T, Fazekas BS, Woods D, Currow DC. The Australia-modified Karnofsky Performance Status (AKPS) scale: a revised scale for contemporary palliative care clinical practice [ISRCTN81117481]. BMC Palliat Care. 2005 Nov 12;4:7. doi: 10.1186/1472-684X-4-7. PMID: 16283937; PMCID: PMC1308820. Available from: https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-4-7.
+		["custodian_organisation"] = <"openEHR Foundation">
+		["references"] = <"Abernethy AP, Shelby-James T, Fazekas BS, Woods D, Currow DC. The Australia-modified Karnofsky Performance Status (AKPS) scale: a revised scale for contemporary palliative care clinical practice [ISRCTN81117481]. BMC Palliat Care. 2005 Nov 12;4:7. doi: 10.1186/1472-684X-4-7. PMID: 16283937; PMCID: PMC1308820. Available from: https://bmcpalliatcare.biomedcentral.com/articles/10.1186/1472-684X-4-7.
 
 ECOG-ACRIN Cancer Research Group [Internet]. Philadelphia: ECOG-ACRIN Cancer Research Group; 2022. ECOG Performance Status Scale; [cited 2022 Jun 03]. Available from: https://ecog-acrin.org/resources/ecog-performance-status/#.
 
@@ -112,13 +106,13 @@ Karnofsky DA, Burchenal JH. The clinical evaluation of chemotherapeutic agents i
 
 Oncoline [Online]. Integraal Kankercentrum Nederland. Appendix 1 - Karnofsky/ECOG Performance Status. [cited 2022 Jun 05]. Available from: https://www.oncoline.nl/uploaded/docs/Depressie/Bijlage%20Karnofsky.pdf.">
 		["current_contact"] = <"Heather Leslie, heather.leslie@atomicainformatics.com">
-		["original_namespace"] = <"com.oceaninformatics">
-		["original_publisher"] = <"Ocean Informatics">
-		["custodian_namespace"] = <"com.oceaninformatics">
-		["MD5-CAM-1.0.1"] = <"5C24BA70857A357E239E2ECF13BE4084">
-		["build_uid"] = <"e768dd90-e8ee-4eb4-a1d8-54a3f40da256">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"C5295942ACCCC02840EFBECAA609187A">
+		["build_uid"] = <"0f9accd7-cc76-4dcd-bcfb-56d69c797828">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
-		["revision"] = <"1.0.0">
+		["revision"] = <"1.0.2">
 	>
 
 definition

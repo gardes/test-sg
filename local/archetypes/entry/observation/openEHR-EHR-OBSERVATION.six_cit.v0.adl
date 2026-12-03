@@ -1,10 +1,21 @@
-﻿archetype (adl_version=1.4; uid=59c72678-9dac-42ae-843b-eeeb5be0ce99)
+﻿archetype (adl_version=1.4; uid=d6751f75-9f9a-43fa-baf4-8faf3c7ba239)
 	openEHR-EHR-OBSERVATION.six_cit.v0
 
 concept
 	[at0000]	-- 6 Item Cognitive Impairment Test (6CIT)
 language
 	original_language = <[ISO_639-1::en]>
+	translations = <
+		["pt-br"] = <
+			language = <[ISO_639-1::pt-br]>
+			author = <
+				["name"] = <"Nelio Borrozzino">
+				["organisation"] = <"Prontmed">
+				["email"] = <"nelio.borrozzino@prontmed.com">
+			>
+			accreditation = <"MS Gerontology">
+		>
+	>
 description
 	original_author = <
 		["name"] = <"Hildegard Franke">
@@ -13,6 +24,19 @@ description
 		["date"] = <"2016-02-26">
 	>
 	details = <
+		["pt-br"] = <
+			language = <[ISO_639-1::pt-br]>
+			purpose = <"Registrar os resultados para cada parâmetro e sua totalidade para o Teste de Declínio Cognitivo de 6 itens (6CIT)">
+			use = <"Use para registrar os resultados para cada parâmetro de componente e a totalidade do 6CIT.
+
+Embora os arquétipos openEHR estejam todos disponíveis gratuitamente sob uma licença aberta, o conteúdo específico deste arquétipo 6CIT é protegido por direitos autorais. Qualquer uso do arquétipo em implementações deve estar em conformidade com os termos estabelecidos pelos proprietários dos direitos autorais.
+
+O Kingshill Research Centre, Swindon, Reino Unido detém os direitos autorais da The Kingshill Versão 2000 do 6CIT, mas permite o uso gratuito para profissionais de saúde.
+
+Informações sobre direitos autorais: https://6cit.co.uk/.">
+			keywords = <"6CIT(en)", "Teste de declínio cognitivo de 6 itens (pt)", "Cognitivo", "Deficiência", "Demência">
+			misuse = <"">
+		>
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the results for each component parameter and their total sum for the 6CIT.">
@@ -25,24 +49,23 @@ The Kingshill Research Centre, Swindon, UK owns the copyright to The Kingshill V
 Copyright information: https://6cit.co.uk/.">
 			keywords = <"6CIT", "cognitive", "impairment", "dementia">
 			misuse = <"">
-			copyright = <"© Apperta Foundation, openEHR Foundation, openEHR Foundation">
+			copyright = <"© Apperta Foundation, openEHR Foundation">
 		>
 	>
 	lifecycle_state = <"in_development">
 	other_contributors = <"Ian McNicoll, freshEHR Clinical Informatics Ltd.", ...>
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Ocean Informatics">
-		["references"] = <"Derived from: <Add reference to original resource here>
-Derived from: https://ckm.apperta.org/ckm/archetypes/1051.32.384
+		["custodian_organisation"] = <"openEHR Foundation">
+		["references"] = <"Derived from: https://ckm.apperta.org/ckm/archetypes/1051.32.384
 
 6CIT Test – Official Application Website. Available from: http://6cit.co.uk/ [cited 25 Feb 2021].">
 		["current_contact"] = <"Hildegard Franke, freshEHR Clinical Informatics Ltd.<hildi@freshehr.com>">
-		["original_namespace"] = <"com.oceaninformatics">
-		["original_publisher"] = <"Ocean Informatics">
-		["custodian_namespace"] = <"com.oceaninformatics">
-		["MD5-CAM-1.0.1"] = <"CAE9BE335E5506B9C91F29FC4AF5E00F">
-		["build_uid"] = <"4825c226-cbd8-43b8-b8f2-fcc8a965e406">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"4FD53A5E972999A34C5D6ECC98C5A52C">
+		["build_uid"] = <"6ad3e280-c1a6-47c5-a491-c29597418f4f">
 		["revision"] = <"0.0.1-alpha">
 	>
 
@@ -251,6 +274,135 @@ ontology
 					text = <"Extension">
 					description = <"Additional information required to extend the model with local content or to align with other reference models or formalisms.">
 					comment = <"For example: local information requirements; or additional metadata to align with FHIR.">
+				>
+			>
+		>
+		["pt-br"] = <
+			items = <
+				["at0000"] = <
+					text = <"Teste de Declínio Cognitivo de 6 Itens (6CIT)">
+					description = <"Um questionário de avaliação usado para rastrear a demência.">
+				>
+				["at0001"] = <
+					text = <"Event Series">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Qualquer evento">
+					description = <"Evento de ponto no tempo ou intervalo padrão, não especificado, que pode ser definido explicitamente em um modelo ou em tempo de execução.">
+				>
+				["at0003"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0004"] = <
+					text = <"Em que ano estamos?">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"Correto">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"Incorreto">
+					description = <"">
+				>
+				["at0007"] = <
+					text = <"Em que mês estamos?">
+					description = <"">
+				>
+				["at0008"] = <
+					text = <"Correto">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"Incorreto">
+					description = <"">
+				>
+				["at0010"] = <
+					text = <"Que horas são (aproximadamente)?">
+					description = <"">
+				>
+				["at0011"] = <
+					text = <"Correto">
+					description = <"">
+				>
+				["at0012"] = <
+					text = <"Incorreto">
+					description = <"">
+				>
+				["at0013"] = <
+					text = <"Conte de trás para frente de 20 a 1.">
+					description = <"">
+				>
+				["at0014"] = <
+					text = <"Correto">
+					description = <"">
+				>
+				["at0015"] = <
+					text = <"Um(1) erro">
+					description = <"">
+				>
+				["at0016"] = <
+					text = <"Mais do que um(1) erro">
+					description = <"">
+				>
+				["at0017"] = <
+					text = <"Diga os meses do ano de trás para frente. (na ordem inversa)">
+					description = <"">
+				>
+				["at0018"] = <
+					text = <"Correto">
+					description = <"">
+				>
+				["at0019"] = <
+					text = <"um (1) erro">
+					description = <"">
+				>
+				["at0020"] = <
+					text = <"mais do que um (1) erro">
+					description = <"">
+				>
+				["at0021"] = <
+					text = <"Repita a frase com o endereço/moradia">
+					description = <"">
+				>
+				["at0022"] = <
+					text = <"Correto">
+					description = <"">
+				>
+				["at0023"] = <
+					text = <"um (1) erro">
+					description = <"">
+				>
+				["at0024"] = <
+					text = <"dois (2) erros">
+					description = <"">
+				>
+				["at0025"] = <
+					text = <"três (3) erros">
+					description = <"">
+				>
+				["at0026"] = <
+					text = <"quatro (4) erros">
+					description = <"">
+				>
+				["at0027"] = <
+					text = <"Tudo errado">
+					description = <"">
+				>
+				["at0028"] = <
+					text = <"Pontuação total">
+					description = <"A soma total de cada parâmetro de componente para o 6CIT.">
+				>
+				["at0031"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0032"] = <
+					text = <"Extensão">
+					description = <"Informações adicionais necessárias para estender o modelo com conteúdo local ou para alinhar com outros modelos de referência ou formalismos.">
+					comment = <"Por exemplo: requisitos de informações locais; ou metadados adicionais para alinhar com padrões FHIR">
 				>
 			>
 		>

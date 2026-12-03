@@ -1,4 +1,4 @@
-﻿archetype (adl_version=1.4; uid=97c3c594-ea80-487b-b23e-687a95cd7a64)
+﻿archetype (adl_version=1.4; uid=fbff84f3-2b33-4245-94f1-6dafe6679c54)
 	openEHR-EHR-OBSERVATION.body_temperature.v2
 
 concept
@@ -9,8 +9,9 @@ language
 		["de"] = <
 			language = <[ISO_639-1::de]>
 			author = <
-				["name"] = <"Sebastian Garde">
-				["organisation"] = <"Ocean Informatics">
+				["name"] = <"Sebastian Garde, Natalia Strauch">
+				["organisation"] = <"Ocean Informatics, Medizinische Hochschule Hannover">
+				["email"] = <"Strauch.Natalia@mh-hannover.de">
 			>
 		>
 		["ru"] = <
@@ -19,6 +20,64 @@ language
 				["name"] = <"Igor Lizunov">
 				["email"] = <"i.lizunov@infinnity.ru">
 			>
+		>
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			author = <
+				["name"] = <"Kirsi Poikela, Jörgen Kuylenstierna, Anette Larsson, Manna Vosta, Åsa Skagerhult">
+				["organisation"] = <"Tieto Sweden AB, eWeave AB, Karolinska University Hospital, Region Östergötland">
+				["email"] = <"ext.kirsi.poikela@tieto.com, jorgen.kuylenstierna@solvikshalsan.se, anette.a.larsson@tietoevry.com, manna.vosta@regionstockholm.se, asa.skagerhult@regionostergotland.se">
+			>
+		>
+		["fi"] = <
+			language = <[ISO_639-1::fi]>
+			author = <
+				["name"] = <"Vesa Peltola, Riikka Lahtela">
+				["organisation"] = <"Tieto Finland, Istekki">
+				["email"] = <"vesa.peltola@tieto.com, riikka.lahtela@istekki.fi">
+			>
+			other_details = <
+				["other_contributors"] = <"Henri Huttunen, Una Oy, Finland
+Heidi Koikkalainen, freshEHR">
+			>
+		>
+		["pt-br"] = <
+			language = <[ISO_639-1::pt-br]>
+			author = <
+				["name"] = <"Ana Paula de Andrade">
+				["organisation"] = <"Core Consulting">
+				["email"] = <"ana.andrade@coreconsulting.com.br">
+			>
+		>
+		["el"] = <
+			language = <[ISO_639-1::el]>
+			author = <
+				["name"] = <"Erasmia Partafylla">
+				["organisation"] = <"Sigmasoft">
+				["email"] = <"c.partafylla@sigmasoft.gr">
+			>
+		>
+		["ar-sy"] = <
+			language = <[ISO_639-1::ar-sy]>
+			author = <
+				["name"] = <"Mona Saleh">
+			>
+		>
+		["it"] = <
+			language = <[ISO_639-1::it]>
+			author = <
+				["name"] = <"Paolo Anedda">
+				["organisation"] = <"Inpeco">
+				["email"] = <"paolo.anedda@inpeco.com">
+			>
+		>
+		["es"] = <
+			language = <[ISO_639-1::es]>
+			author = <
+				["name"] = <"Domingo Liotta">
+				["organisation"] = <"University of Morón">
+			>
+			accreditation = <"University of Morón">
 		>
 		["es-ar"] = <
 			language = <[ISO_639-1::es-ar]>
@@ -31,27 +90,20 @@ language
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
 			author = <
-				["name"] = <"Lars Bitsch-Larsen">
-				["organisation"] = <"Haukeland University Hospital of Bergen, Norway">
+				["name"] = <"Lars Bitsch-Larsen, Liv Laugen">
+				["organisation"] = <"Haukeland University Hospital of Bergen, Norway, ​Oslo University Hospital, Norway">
 				["email"] = <"lbla@helse-bergen.no
 
-">
+, liv.laugen@ous-hf.no">
 			>
 			accreditation = <"MD, DEAA, MBA, spec in anesthesia, spec in tropical medicine.">
 		>
-		["pt-br"] = <
-			language = <[ISO_639-1::pt-br]>
+		["ja"] = <
+			language = <[ISO_639-1::ja]>
 			author = <
-				["name"] = <"Marco Borges">
-				["organisation"] = <"P2D">
-				["email"] = <"marco.borges@p2d.com.br">
-			>
-			accreditation = <"P2D Health Advisor Council">
-		>
-		["ar-sy"] = <
-			language = <[ISO_639-1::ar-sy]>
-			author = <
-				["name"] = <"Mona Saleh">
+				["name"] = <"Shinji Kobayashi">
+				["organisation"] = <"NPO openEHR Japan, National Institute of Public Health">
+				["email"] = <"skoba@moss.gr.jp">
 			>
 		>
 		["fa"] = <
@@ -61,13 +113,25 @@ language
 				["organisation"] = <"Ocean Informatics">
 			>
 		>
-		["es"] = <
-			language = <[ISO_639-1::es]>
+		["nl"] = <
+			language = <[ISO_639-1::nl]>
 			author = <
-				["name"] = <"Domingo Liotta">
-				["organisation"] = <"University of Morón">
+				["name"] = <"Joost Holslag">
+				["organisation"] = <"Nedap">
+				["email"] = <"joost.holslag@nedap.com">
 			>
-			accreditation = <"University of Morón">
+			accreditation = <"MD">
+		>
+		["ca"] = <
+			language = <[ISO_639-1::ca]>
+			author = <
+				["name"] = <"Clara Calleja Vega">
+				["organisation"] = <"CatSalut. Servei Català de la Salut.">
+				["email"] = <"ccalleja@catsalut.cat">
+			>
+			other_details = <
+				["other_contributors"] = <"TRADCREA">
+			>
 		>
 	>
 description
@@ -80,22 +144,16 @@ description
 	details = <
 		["de"] = <
 			language = <[ISO_639-1::de]>
-			purpose = <"Zur Messung der Temperatur einer Person - als Surrogat for die Temperatur des gesamten Körpers.">
-			use = <"Benutzt zur Aufzeichnung der gesamten Körpertemperatur einer Person oder eines Körpers.
+			purpose = <"Zur Darstellung der gemessenen Temperatur einer Person - als Surrogat für die Temperatur des gesamten Körpers.">
+			use = <"Zur Darstellung der gesamten Körpertemperatur einer Person oder eines Körpers.
 
-
-
-Wenn benötigt, können zusätzliche Cluster Archetypen eingefügt werden, um zusätzliche Statusdaten bereitzustellen - darunter Details zu Umgebungsbedingungen, Menstruationszyklus und Betätigung.
-
-
+Wenn benötigt, können zusätzliche Cluster-Archetypen eingefügt werden, um zusätzliche Statusdaten bereitzustellen - darunter Details zu Umgebungsbedingungen und Belastungsdetails.
 
 Bitte beachten: Die Stelle und Methode der Messung muss ggf. dem Endverbraucher angezeigt werden, um eine präzise Interpretation der gemessenen Temperatur zu ermöglichen.">
-			keywords = <"Temperatur", "Körper", "Kern", "Fieber", "Hypothermie", "Hyperthermie">
-			misuse = <"Dieser Archetyp soll nicht benutzt werden, um die Messung der Temperatur irgendeines anderen Objekts zu dokumentieren.
+			keywords = <"Temperatur", "Körper", "Ganzes", "Fieber", "Hypothermie", "Hyperthermie">
+			misuse = <"Dieser Archetyp soll nicht für die Darstellung der Temperaturmessung eines anderen Objekts verwendet werden.
 
-
-
-Dieser Archetyp soll nicht benutzt werden, um die Temperatur eines Körperteils isoliert zu messen, z. B. die Temperatur an der Fußsohle im Rahmen des Managements von chronischem Diabetes.">
+Dieser Archetyp darf nicht verwendet werden, um die Temperatur eines Körperteils isoliert darzustellen, z. B. die Temperatur an der Fußsohle im Rahmen des Managements von chronischem Diabetes.">
 			copyright = <"© openEHR Foundation">
 		>
 		["ru"] = <
@@ -109,8 +167,99 @@ Dieser Archetyp soll nicht benutzt werden, um die Temperatur eines Körperteils 
 Этот архетип не следует использовать для записи температуры части тела, например, отдельного измерения температуры ступни в лечении больных с диабетической стопой.">
 			copyright = <"© openEHR Foundation">
 		>
-		["es-ar"] = <
-			language = <[ISO_639-1::es-ar]>
+		["sv"] = <
+			language = <[ISO_639-1::sv]>
+			purpose = <"Att registrera en uppmätt kroppstemperatur hos en individ som ett indirekt mått på kroppens kärntemperatur.">
+			use = <"Att registrera en uppmätt kroppstemperatur hos en individ som ett indirekt mått på kroppens kärntemperatur.
+
+Ytterligare CLUSTER-arketyper kan inkluderas för att beskriva andra omständigheter såsom miljöförhållanden och detaljer om fysiskt ansträngning där det är tillämpligt.
+
+Observera att mätplatsen och mätmetoden kan behöva visas för slutanvändaren för att underlätta en korrekt tolkning av den registrerade temperaturen. 
+">
+			keywords = <"temperatur", "temp", "kropp", "kärna", "feber", "hypotermi", "hypertermi">
+			misuse = <"Ska inte användas för att registrera temperaturen av något annat föremål.
+
+Ska inte användas för att registrera temperaturen av en enskild kroppsdel, exempelvis temperaturen på fotsulan som en del i ett vårdprogram för diabetiker.">
+		>
+		["fi"] = <
+			language = <[ISO_639-1::fi]>
+			purpose = <"Henkilön lämpötilan mittaamista varten.">
+			use = <"Yksilön lämpötilan kirjaamista varten.
+
+Lisäklustereita voidaan sisällyttää lisätietojen tallentamista varten, mukaan lukien ympäristöolosuhteet ja yksityiskohtaiset rasitustiedot.
+
+Huomio: Mittauspaikka ja mittaustapa voi olla hyödyllistä näyttää käyttäjälle lämpötilan tarkan tulkinnan helpottamiseksi.">
+			keywords = <"lämpötila, kuume, hypotermia, hypertermia", ...>
+			misuse = <"Tätä arkkityyppiä ei käytetä kuvaamaan minkään muun kohteen kuin potilaan lämpötilaa.
+
+Tätä arkkityyppiä ei käytetä kehon osan lämpötilan tallentamiseen erillään, esim. jalan pohjan lämpötila osana kroonista diabeteksen hoitoa.">
+		>
+		["pt-br"] = <
+			language = <[ISO_639-1::pt-br]>
+			purpose = <"Registrar a temperatura aferida de uma pessoa - substituto para temperatura corporal central.">
+			use = <"Usado para registrar a temperatura corporal de uma pessoa, o qual é um substituto para a temperatura corporal central.
+Clusters adicionais podem ser incluídos para fornecer dados adicionais - incluindo as condições ambientais e detalhes de esforço, quando apropriado.
+
+Observação: O local e método de gravação podem precisar ser exibidos ao usuário final para facilitar a interpretação exata da temperatura registrada.">
+			keywords = <"temperatura", "corpo", "central", "febre", "hipotermia", "hipertermia">
+			misuse = <"Esse arquétipo não pode ser usado para registrar a temperatura de qualquer outro objeto.
+Esse arquétipo não pode ser usado para registrar a temperatura de uma parte do corpo isoladamente, por exemplo, temperatura da sola do pé, como parte do controle de diabetes crônica.">
+			copyright = <"© openEHR Foundation">
+		>
+		["el"] = <
+			language = <[ISO_639-1::el]>
+			purpose = <"Για την καταγραφή της μετρούμενης θερμοκρασίας ενός ατόμου - ως υποκατάστατο για τη θερμοκρασία του πυρήνα του σώματος.">
+			use = <"Χρησιμοποιείται για την καταγραφή της μέτρησης της θερμοκρασίας σώματος ενός ατόμου, η οποία είναι υποκατάστατο της βασικής θερμοκρασίας σώματος του ατόμου.
+
+Μπορούν να συμπεριληφθούν πρόσθετες ομάδες για την παροχή πρόσθετων δεδομένων κατάστασης - συμπεριλαμβανομένων των περιβαλλοντικών συνθηκών και των λεπτομερειών άσκησης, κατά περίπτωση.
+
+Σημείωση: Ο ιστότοπος και η μέθοδος καταγραφής ενδέχεται να χρειαστεί να εμφανίζονται στον τελικό χρήστη για να διευκολύνεται η ακριβής ερμηνεία της θερμοκρασίας που καταγράφεται.">
+			keywords = <"θερμοκρασία", "σώμα", "πυρήνας", "Πυρετός", "υποθερμία", "υπερθερμία">
+			misuse = <"Αυτό το αρχέτυπο δεν πρέπει να χρησιμοποιείται για την καταγραφή της θερμοκρασίας οποιουδήποτε άλλου αντικειμένου.
+
+Αυτό το αρχέτυπο δεν πρέπει να χρησιμοποιείται για την καταγραφή της θερμοκρασίας ενός μέρους του σώματος μεμονωμένα, π. χ. της θερμοκρασίας του πέλματος του ποδιού ως μέρος της χρόνιας διαχείρισης του διαβήτη.">
+		>
+		["ar-sy"] = <
+			language = <[ISO_639-1::ar-sy]>
+			purpose = <"لتسجيل درجة الحرارة التي تم قياسها للشخص - كبديل عن درجة حرارة الجسم كله">
+			use = <"يستخدم لتسجيل حرارة جميع الجسم للشخص أو الجثة.
+يمكن تضمين عناقيد أخرى للإمداد بالمزيد من تفاصيل الحالة - بما في ذلك العوامل البيئية, تفاصيل الدورة الشهرية, تفاصيل المجهود, حيثما تطلب الأمر.
+الرجاء ملاحظة: قد يكون من الواجب عرض هذا الموقع و طريقة التسجيل للمستخدِم النهائي لتسهيل التفسير الدقيق للحرارة التي يتم تسجيلها.">
+			keywords = <"الحرارة", "الجسم", "اللُّب", "الحمى", "انخفاض الحرارة", "فرط الحرارة">
+			misuse = <"هذا النموذج لا يستخدم لتسجيل حرارة أي شيئ آخر.
+هذا النموذج لا يستخدم لتسجيل الحرارة لجزء معزول من الجسم, مثلا حرارة أخمص القدم كجزء من التدبير العلاجي لمرض السكري المزمن.">
+			copyright = <"© openEHR Foundation">
+		>
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To record the measured temperature of a person - as a surrogate for the core body temperature.">
+			use = <"Used for recording the measurement of an individual's body temperature, which is a surrogate for the core body temperature of the individual.
+
+Additional clusters can be included to provide additional state data - including environmental conditions and exertion details, where appropriate.
+
+Please Note: The site and method of recording may need to be displayed to the end user to facilitate accurate interpretation of the temperature recorded.">
+			keywords = <"temperature", "body", "core", "fever", "hypothermia", "hyperthermia">
+			misuse = <"This archetype is not to be used to record the temperature of any other object.
+
+This archetype is not to be used to record the temperature of a part of the body in isolation e.g. temperature of the sole of the foot as a part of chronic diabetes management.">
+			copyright = <"© openEHR Foundation">
+		>
+		["it"] = <
+			language = <[ISO_639-1::it]>
+			purpose = <"Registrare la temperatura misurata di una persona - come surrogato della temperatura del corpo centrale.">
+			use = <"
+Utilizzato per registrare la misurazione della temperatura corporea di un individuo, che è un indicatore della temperatura corporea interna dell'individuo.
+
+Possono essere inclusi ulteriori cluster per fornire dati aggiuntivi sullo stato - comprese le condizioni ambientali e i dettagli dello stato di fatica, se del caso.
+
+Nota: il sito e il metodo di registrazione potrebbero dover essere visualizzati all'utente finale per facilitare l'interpretazione accurata della temperatura registrata.">
+			keywords = <"temperatura, corpo, tronco, febbre, ipotermia, ipertermia", ...>
+			misuse = <"Questo archetipo non deve essere usato per registrare la temperatura di alcun altro oggetto.
+
+Questo archetipo non deve essere usato per registrare la temperatura di una parte del corpo in isolamento, ad esempio la temperatura della pianta del piede come parte della gestione del diabete cronico">
+		>
+		["es"] = <
+			language = <[ISO_639-1::es]>
 			purpose = <"Registrar la temperatura medida de una persona - como un derivado de la temperatura corporal">
 			use = <"Usar para registrar la temperatura corporal de una persona o cuerpo.
 Clusters adicionales pueden incluirse para proveer datos adicionales de estado - incluyendo condiciones ambientales, detalles del ciclo menstrual y de ejercicio físico, cuando se considera apropiado.
@@ -123,44 +272,35 @@ Este arquetipo no debe usarse para registrar la temperatura de una parte del cue
 		["nb"] = <
 			language = <[ISO_639-1::nb]>
 			purpose = <"Brukes til å registrere et individs målte kroppstemperatur, som uttrykk for kjernetemperaturen.">
-			use = <"Brukes til å dokumentere et individs kjernetemperatur. Det kan legges til CLUSTERE for å tilføre tillegsinformasjon, inkludert miljømessige forhold (eksponering), detaljer om menstruasjonssyklus og informasjon om fysisk anstrengelse, der hvor dette er relevant. NB: Målemetode og -sted vil ofte måtte vises til sluttbruker for at de dokumenterte temperaturverdiene skal kunne tolkes korrekt.">
-			keywords = <"temperatur", "kropp", "kjerne", "feber", "hypotermi", "hypertermi", "temperaturmåling", "overoppheting", "nedkjøling", "heteslag">
-			misuse = <"Arketypen skal ikke brukes til å registrere andre objekters eller en isolert kroppsdels temperatur.">
-			copyright = <"© openEHR Foundation">
-		>
-		["pt-br"] = <
-			language = <[ISO_639-1::pt-br]>
-			purpose = <"Para registrar a temperatura aferida de uma pessoa - com valor médio equivalente para o corpo inteiro.">
-			use = <"Usado para registrar a temperatura corporal de uma pessoa ou organismo.
-Clusters adicionais podem ser incluídos para fornecer dados adicionais - incluindo as condições ambientais, os detalhes do ciclo menstrual e detalhes de esforço, se for caso.
+			use = <"Brukes til å dokumentere et individs kjernetemperatur.
 
-Observação: O local e método de gravação podem precisar de ser exibidos ao usuário final para facilitar a interpretação exata da temperatura registrada.">
-			keywords = <"temperatura", "corpo", "febre", "hipotermia", "hipertermia">
-			misuse = <"Esse arquétipo não pode ser usado para registrar a temperatura de qualquer outro objeto.
-Esse arquétipo não pode ser usado para registrar a temperatura de uma parte do corpo isoladamente, por exemplo, temperatura da sola do pé, como parte do controle de diabetes crônica.">
+Det kan legges til CLUSTERE for å tilføre tillegsinformasjon, inkludert miljømessige forhold (eksponering), detaljer om menstruasjonssyklus og informasjon om fysisk anstrengelse, der hvor dette er relevant.
+
+NB: Målemetode og -sted vil ofte måtte vises til sluttbruker for at de dokumenterte temperaturverdiene skal kunne tolkes korrekt.">
+			keywords = <"temperatur", "kropp", "kjerne", "feber", "hypotermi", "hypertermi", "temperaturmåling", "overoppheting", "nedkjøling", "heteslag">
+			misuse = <"Arketypen skal ikke brukes til å registrere andre objekters eller en isolert kroppsdels temperatur f.eks. temperatur på fotsålen som en del av kronisk diabetesbehandling.">
 			copyright = <"© openEHR Foundation">
 		>
-		["en"] = <
-			language = <[ISO_639-1::en]>
-			purpose = <"To record the measured temperature of a person - as a surrogate for the core body temperature.">
-			use = <"Used for recording the measurement of an individual's body temperature, which is a surrogate for the core body temperature of the individual.
-Additional clusters can be included to provide additional state data - including environmental conditions and exertion details, where appropriate.
-Please Note: The site and method of recording may need to be displayed to the end user to facilitate accurate interpretation of the temperature recorded.">
-			keywords = <"temperature", "body", "core", "fever", "hypothermia", "hyperthermia">
-			misuse = <"This archetype is not to be used to record the temperature of any other object.
-This archetype is not to be used to record the temperature of a part of the body in isolation e.g. temperature of the sole of the foot as a part of chronic diabetes management.">
+		["es-ar"] = <
+			language = <[ISO_639-1::es-ar]>
+			purpose = <"Registrar la temperatura medida de una persona - como un derivado de la temperatura corporal">
+			use = <"Usar para registrar la temperatura corporal de una persona o cuerpo.
+Clusters adicionales pueden incluirse para proveer datos adicionales de estado - incluyendo condiciones ambientales, detalles del ciclo menstrual y de ejercicio físico, cuando se considera apropiado.
+Tener en cuenta: El sitio y el método del registro quizás sea necesario mostrarlo al usuario final, para la adecuada interpretación del registro de temperatura.">
+			keywords = <"temperatura", "cuerpo", "central", "fiebre", "hipotermia", "hipertermia">
+			misuse = <"Este arquetipo no debe usarse para registrar la temperatura de cualquier otro objeto.
+Este arquetipo no debe usarse para registrar la temperatura de una parte del cuerpo aislado por ej: la temperatura de la planta del pie como parte del manejo de la diabetes crónica.">
 			copyright = <"© openEHR Foundation">
 		>
-		["ar-sy"] = <
-			language = <[ISO_639-1::ar-sy]>
-			purpose = <"لتسجيل درجة الحرارة التي تم قياسها للشخص - كبديل عن درجة حرارة الجسم كله">
-			use = <"يستخدم لتسجيل حرارة جميع الجسم للشخص أو الجثة.
-يمكن تضمين عناقيد أخرى للإمداد بالمزيد من تفاصيل الحالة - بما في ذلك العوامل البيئية, تفاصيل الدورة الشهرية, تفاصيل المجهود, حيثما تطلب الأمر.
-الرجاء ملاحظة: قد يكون من الواجب عرض هذا الموقع و طريقة التسجيل للمستخدِم النهائي لتسهيل التفسير الدقيق للحرارة التي يتم تسجيلها.">
-			keywords = <"الحرارة", "الجسم", "اللُّب", "الحمى", "انخفاض الحرارة", "فرط الحرارة">
-			misuse = <"هذا النموذج لا يستخدم لتسجيل حرارة أي شيئ آخر.
-هذا النموذج لا يستخدم لتسجيل الحرارة لجزء معزول من الجسم, مثلا حرارة أخمص القدم كجزء من التدبير العلاجي لمرض السكري المزمن.">
-			copyright = <"© openEHR Foundation">
+		["ja"] = <
+			language = <[ISO_639-1::ja]>
+			purpose = <"深部体温の代用として計測された人の体温を記録するため。">
+			use = <"測定対象の個人の深部体温の代用として計測された体温を記録するために用いられる。
+さらに状態データを表すために、追加のクラスタを内包することもできる。たとえば、環境条件や、月経周期の詳細、労作についての詳細を必要に応じて内包する。
+注意：計測された温度を正確に解釈するためにエンドユーザーに記録方法や部位を示す必要があるかもしれない。">
+			keywords = <"体温", "人体", "深部体温", "発熱", "低体温", "高体温">
+			misuse = <"このアーキタイプは、体温以外を計測するためには用いられない。
+このアーキタイプは、身体において独立した一部の温度を記録するためには用いられない。たとえば、糖尿病の慢性期管理の一環として、足底温を計測すること。">
 		>
 		["fa"] = <
 			language = <[ISO_639-1::fa]>
@@ -174,30 +314,46 @@ This archetype is not to be used to record the temperature of a part of the body
    ">
 			copyright = <"© openEHR Foundation">
 		>
-		["es"] = <
-			language = <[ISO_639-1::es]>
-			purpose = <"Registrar la temperatura medida de una persona - como un derivado de la temperatura corporal">
-			use = <"Usar para registrar la temperatura corporal de una persona o cuerpo.
-Clusters adicionales pueden incluirse para proveer datos adicionales de estado - incluyendo condiciones ambientales, detalles del ciclo menstrual y de ejercicio físico, cuando se considera apropiado.
-Tener en cuenta: El sitio y el método del registro quizás sea necesario mostrarlo al usuario final, para la adecuada interpretación del registro de temperatura.">
-			keywords = <"temperatura", "cuerpo", "central", "fiebre", "hipotermia", "hipertermia">
-			misuse = <"Este arquetipo no debe usarse para registrar la temperatura de cualquier otro objeto.
-Este arquetipo no debe usarse para registrar la temperatura de una parte del cuerpo aislado por ej: la temperatura de la planta del pie como parte del manejo de la diabetes crónica.">
-			copyright = <"© openEHR Foundation">
+		["nl"] = <
+			language = <[ISO_639-1::nl]>
+			purpose = <"Voor het vastleggen van de gemeten temperatuur van een persoon - als surrogaat van de kerntemperatuur van het lichaam.">
+			use = <"Gebruikt voor het vastleggen van de meting van de lichaamstemperatuur van een individu, wat een surrogaat is van de kerntemperatuur van het lichaam van een individu.
+
+Waar gepast kunnen extra clusters toegevoegd worden voor het ondersteunen van extra data over de toestand - inclusief omgevingsfactoren en inspannings details.
+
+Nota bene: de plaats en methode van de meting dienen mogelijk weer gegeven te worden aan de eindgebruiker om precieze interpretatie van de vastgelegde temperatuur mogelijk te maken.">
+			keywords = <"temperatuur", "lichaam", "kern", "koorts", "hypothermie", "hyperthermie">
+			misuse = <"Dit archetype dient niet gebruikt te worden voor het vastleggen van de temperatuur van een (ander) object.
+
+Dit archetype dient niet gebruikt te worden voor het vastleggen van de temperatuur van een specifiek lichaamsdeel, bijvoorbeeld de temperatuur van de voetzool zoals bij chronische diabeteszorg.">
+		>
+		["ca"] = <
+			language = <[ISO_639-1::ca]>
+			purpose = <"Registrar el mesurament de la temperatura corporal d'un pacient, com a substitut de la temperatura central.">
+			use = <"S'utilitza per registrar la mesura de la temperatura corporal d'un pacient, que és un substitut de la temperatura corporal central.
+
+Es poden incloure clústers addicionals per proporcionar dades addicionals de l'estat, incloses les condicions ambientals i els detalls d'esforç, si escau.
+
+Tingueu en compte que potser calgui mostrar al pacient el lloc i el mètode d'enregistrament per tal de facilitar una interpretació precisa de la temperatura registrada.">
+			keywords = <"temperatura", "cos", "central", "febre", "hipotèrmia", "hipertèrmia">
+			misuse = <"No s'ha d'utilitzar per registrar la temperatura de cap altre objecte.
+No s'ha d'utilitzar per registrar la temperatura d'una part del cos de manera aïllada, per exemple, la temperatura de la planta del peu com a part de la gestió de la diabetis crònica.">
 		>
 	>
-	lifecycle_state = <"in_development">
-	other_contributors = <"Morten Aas, Oslo Universitetssykehus, Norway", "Tomas Alme, DIPS ASA, Norway", "Anne Pauline Anderssen, Helse Nord RHF, Norway", "Vebjørn Arntzen, Oslo universitetssykehus HF, Norway", "Silje Ljosland Bakke, Helse Bergen HF, Norway (Editor)", "Knut Bernstein", "Lars Bitsch-Larsen, Haukeland University Hospital, Bergen, Norway", "Shahla Foozonkhah", "Einar Fosse, UNN HF, Norwegian Centre for Integrated Care and Telemedicine, Norway", "Sebastian Garde", "Bjørn Grøva, Helsedirektoratet, Norway", "Atle Hansen, Universitetssykehuset Nord-Norge, Norway", "Kristian Heldal, Telemark Hospital Trust, Norway", "Andreas Hering, Helse Bergen HF, Haukeland universitetssjukehus, Norway", "Anca Heyd, DIPS ASA, Norway", "Erling Are Hole, Helse Bergen, Norway", "Omer Hotomaroglu", "Sundaresan Jaganathan", "Heather Leslie", "Hallvard Lærum, Oslo Universitetssykehus HF, Norway", "Ian McNicoll", "Lars Ivar Mehlum, Helse Bergen HF, Norway", "Mette Monsen, Helse Bergen HF, Norway", "Hugo Nilssen, UNN HF K3K/Tromsø, Norway", "Thomas Schopf, University Hospital of North-Norway, Norway", "Ingrid Smith, Helse Bergen, Norway", "Nils Thomas Songstad, UNN HF, BUK, Barneavdelingen., Norway", "Line Sæle, Helse Vest IKT, Norway", "Arne Løberg Sæter, DIPS ASA, Norway", "Jan Inge Sørheim, Helse Bergen, Haukeland uniersitetssjukehus, Norway", "Micaela Thierley, Helse Bergen, Norway", "Kevin Thon, SKDE, Norway", "John Tore Valand, Haukeland Universitetssjukehus, Norway (Editor)">
+	lifecycle_state = <"published">
+	other_contributors = <"Morten Aas, Oslo Universitetssykehus, Norway", "Tomas Alme, DIPS ASA, Norway", "Erling Are Hole, Helse Bergen, Norway", "Vebjørn Arntzen, Oslo universitetssykehus HF, Norway", "Silje Ljosland Bakke, Nasjonal IKT HF, Norway (openEHR Editor)", "Knut Bernstein", "Lars Bitsch-Larsen, Haukeland University Hospital, Bergen, Norway", "Shahla Foozonkhah", "Einar Fosse, UNN HF, Norwegian Centre for Integrated Care and Telemedicine, Norway", "Sebastian Garde", "Bjørn Grøva, Helsedirektoratet, Norway", "Atle Hansen, Universitetssykehuset Nord-Norge, Norway", "Kristian Heldal, Telemark Hospital Trust, Norway", "Andreas Hering, Helse Bergen HF, Haukeland universitetssjukehus, Norway", "Anca Heyd, DIPS ASA, Norway", "Omer Hotomaroglu", "Jan Inge Sørheim, Helse Bergen, Haukeland uniersitetssjukehus, Norway", "Lars Ivar Mehlum, Helse Bergen HF, Norway", "Sundaresan Jaganathan", "Heather Leslie, Atomica Informatics, Australia (openEHR Editor)", "Hallvard Lærum, Oslo Universitetssykehus HF, Norway", "Arne Løberg Sæter, DIPS ASA, Norway", "Ian McNicoll, freshEHR Clinical Informatics, United Kingdom (openEHR Editor)", "Mette Monsen, Helse Bergen HF, Norway", "Hugo Nilssen, UNN HF K3K/Tromsø, Norway", "Anne Pauline Anderssen, Helse Nord RHF, Norway", "Thomas Schopf, University Hospital of North-Norway, Norway", "Ingrid Smith, Helse Bergen, Norway", "Line Sæle, Helse Vest IKT, Norway", "Micaela Thierley, Helse Bergen, Norway", "Nils Thomas Songstad, UNN HF, BUK, Barneavdelingen., Norway", "Kevin Thon, SKDE, Norway", "John Tore Valand, Haukeland Universitetssjukehus, Norway (Editor)">
 	other_details = <
-		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Ocean Informatics">
-		["references"] = <"Kroppstemperatur, Avskrevet arketype [Internet]. Nasjonal IKT, Nasjonal IKT Clinical Knowledge Manager [sitert: 2018-01-11]. Hentet fra: http://arketyper.no/ckm/#showArchetype_1078.36.54">
-		["original_namespace"] = <"com.oceaninformatics">
-		["original_publisher"] = <"Ocean Informatics">
-		["custodian_namespace"] = <"com.oceaninformatics">
-		["MD5-CAM-1.0.1"] = <"C413F1C04F46A807D538BF3290CA6794">
-		["build_uid"] = <"c79b2f10-86a3-456d-80c0-f1675118525a">
-		["revision"] = <"2.0.0-alpha">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"Nasjonal IKT">
+		["references"] = <"Body temperature, Deprecated archetype [Internet]. openEHR Foundation, openEHR Clinical Knowledge Manager [cited: 2018-01-11]. Available from: http://openehr.org/ckm/#showArchetype_1013.1.49">
+		["current_contact"] = <"Heather Leslie, Atomica Informatics<heather.leslie@atomicainformatics.com>">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"no.nasjonalikt">
+		["MD5-CAM-1.0.1"] = <"411903DB5C73EC2DFE1379DAB272046E">
+		["build_uid"] = <"63c879c8-a659-467a-8a7f-d9456a49e163">
+		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact http://www.snomed.org/snomed-ct/get-snomedct or info@snomed.org.">
+		["revision"] = <"2.1.9">
 	>
 
 definition
@@ -212,7 +368,7 @@ definition
 									ELEMENT[at0004] matches {    -- Temperature
 										value matches {
 											C_DV_QUANTITY <
-												property = <[openehr::127]>
+												
 												list = <
 													["1"] = <
 														units = <"Cel">
@@ -259,16 +415,21 @@ definition
 											DV_TEXT matches {*}
 										}
 									}
-									ELEMENT[at0065] occurrences matches {0..1} matches {    -- Current day of menstrual cycle
+									ELEMENT[at0065] occurrences matches {0..1} matches {    -- Day of menstrual cycle
 										value matches {
 											DV_COUNT matches {
 												magnitude matches {|>=1|}
 											}
 										}
 									}
+									ELEMENT[at0066] occurrences matches {0..*} matches {    -- Confounding factors
+										value matches {
+											DV_TEXT matches {*}
+										}
+									}
 									allow_archetype CLUSTER[at0056] occurrences matches {0..*} matches {    -- Environmental conditions
 										include
-											archetype_id/value matches {/openEHR-EHR-CLUSTER\.environmental_conditions\.v1|openEHR-EHR-CLUSTER\.environmental_conditions\.v0|openEHR-EHR-CLUSTER\.device(-[a-zA-Z0-9_]+)*\.v1/}
+											archetype_id/value matches {/openEHR-EHR-CLUSTER\.environmental_conditions\.v1|openEHR-EHR-CLUSTER\.environmental_conditions\.v0/}
 									}
 									allow_archetype CLUSTER[at0057] occurrences matches {0..1} matches {    -- Exertion
 										include
@@ -309,15 +470,13 @@ definition
 					}
 					allow_archetype CLUSTER[at0064] occurrences matches {0..*} matches {    -- Structured measurement location
 						include
-							archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1/}
+							archetype_id/value matches {/openEHR-EHR-CLUSTER\.anatomical_location(-[a-zA-Z0-9_]+)*\.v1|openEHR-EHR-CLUSTER\.anatomical_location_relative\.v1/}
 					}
 					allow_archetype CLUSTER[at0059] occurrences matches {0..1} matches {    -- Device
 						include
 							archetype_id/value matches {/openEHR-EHR-CLUSTER\.device\.v1/}
 					}
 					allow_archetype CLUSTER[at0062] occurrences matches {0..*} matches {    -- Extension
-						include
-							archetype_id/value matches {/.*/}
 					}
 				}
 			}
@@ -325,7 +484,7 @@ definition
 	}
 
 ontology
-	terminologies_available = <"LNC205", ...>
+	terminologies_available = <"LNC205", "SNOMED-CT">
 	term_definitions = <
 		["ar-sy"] = <
 			items = <
@@ -347,7 +506,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"درجة الحرارة">
-					description = <"درجة الحرارة التي تم قياسها - كبديل عن الجسم الكلي">
+					description = <"*The measured temperature. (en)">
 				>
 				["at0020"] = <
 					text = <"*Protocol(en)">
@@ -355,7 +514,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					description = <"*Simple description about the site of measurement. (en)">
 				>
 				["at0022"] = <
 					text = <"الفم">
@@ -411,7 +570,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"وصف الضغط الحرارة">
-					description = <"وصف للظروف المُطبَّقة على المريض و التي قد تؤثر على درجة الحرارة التي يتم قياسها">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
 				>
 				["at0043"] = <
 					text = <"الجلد/ البشرة">
@@ -439,7 +598,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"الجهيزة">
-					description = <"تفاصيل حول الجهيزة المستخدمة لقياس درجة حرارة الجسم">
+					description = <"*Details about the device used to measure body temperature. (en)">
 				>
 				["at0060"] = <
 					text = <"*Tinning(en)">
@@ -451,8 +610,8 @@ ontology
 				>
 				["at0062"] = <
 					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
 				>
 				["at0063"] = <
 					text = <"*Comment(en)">
@@ -460,11 +619,16 @@ ontology
 				>
 				["at0064"] = <
 					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					description = <"*Structured details about the location of measurement. (en)">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"*Day of menstrual cycle(en)">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*DV_TEXT (en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
 				>
 			>
 		>
@@ -488,7 +652,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Температура(ru)">
-					description = <"Измеряется температура тела (как суррогат для всего тела).">
+					description = <"*The measured temperature. (en)">
 				>
 				["at0020"] = <
 					text = <"*Protocol(en)">
@@ -496,7 +660,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					description = <"*Simple description about the site of measurement. (en)">
 				>
 				["at0022"] = <
 					text = <"Рот">
@@ -552,7 +716,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"Тепловой стресс">
-					description = <"Описание особенностей, которые могут повлиять на результат измерения температуры тела.">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
 				>
 				["at0043"] = <
 					text = <"Кожа">
@@ -580,7 +744,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"Устройство">
-					description = <"Информация об устройстве, используемом для измерения температуры тела.">
+					description = <"*Details about the device used to measure body temperature. (en)">
 				>
 				["at0060"] = <
 					text = <"*Tinning(en)">
@@ -592,8 +756,8 @@ ontology
 				>
 				["at0062"] = <
 					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
 				>
 				["at0063"] = <
 					text = <"*Comment(en)">
@@ -601,11 +765,16 @@ ontology
 				>
 				["at0064"] = <
 					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					description = <"*Structured details about the location of measurement. (en)">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"*Day of menstrual cycle(en)">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*DV_TEXT (en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
 				>
 			>
 		>
@@ -629,7 +798,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Temperatur">
-					description = <"Målt kroppstemperatur som uttrykk for kjernetemperatur.">
+					description = <"Den målte temperaturen.">
 				>
 				["at0020"] = <
 					text = <"*Protocol(en)">
@@ -637,7 +806,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"Målested">
-					description = <"Det anatomiske målestedet for måling av temperatur.">
+					description = <"Enkel beskrivelse av målestedet.">
 				>
 				["at0022"] = <
 					text = <"Munn">
@@ -645,7 +814,7 @@ ontology
 				>
 				["at0023"] = <
 					text = <"Øre">
-					description = <"Temperatur målt ved infrarød stråling fra trommehinnen i ytre ørekanal.">
+					description = <"Temperatur måles fra den ytre øregangen.">
 				>
 				["at0024"] = <
 					text = <"Armhule">
@@ -692,8 +861,8 @@ ontology
 					description = <"Individet er mer påkledt eller tildekket enn temperaturen i omgivelsene skulle tilsi.">
 				>
 				["at0041"] = <
-					text = <"Aktiv temperaturpåvirkning">
-					description = <"Beskrivelse av aktive tiltak som påvirker den målte kroppstemperaturen, f.eks. bruk av varmeteppe, kalde omslag, isbad eller hjerte/lungemaskin ved oppvarming av hypotermiske pasienter.">
+					text = <"Beskrivelse termisk belastning">
+					description = <"Narrativ beskrivelse av forholdene som kan påvirker den målte kroppstemperaturen til individet.)">
 				>
 				["at0043"] = <
 					text = <"Hud">
@@ -712,8 +881,8 @@ ontology
 					description = <"Temperatur målt i lysken.">
 				>
 				["at0056"] = <
-					text = <"Detaljer om temperaturpåvirkning">
-					description = <"Detaljer om omgivelser eller midler for aktiv temperaturpåvirkning da temperaturen ble målt.">
+					text = <"Miljøpåvirkninger">
+					description = <"Detaljer om miljøforholdene på tidspunktet for temperaturmåling.">
 				>
 				["at0057"] = <
 					text = <"Fysisk anstrengelse">
@@ -721,7 +890,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"Måleinstrument">
-					description = <"Detaljer om måleinstrumentet som ble brukt til å måle temperaturen.">
+					description = <"Detaljer om måleinstrument som ble brukt til å måle temperaturen">
 				>
 				["at0060"] = <
 					text = <"Tinning">
@@ -734,7 +903,7 @@ ontology
 				["at0062"] = <
 					text = <"Tilleggsinformasjon">
 					description = <"Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.">
-					comment = <"For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI.">
+					comment = <"For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR.">
 				>
 				["at0063"] = <
 					text = <"Kommentar">
@@ -742,11 +911,16 @@ ontology
 				>
 				["at0064"] = <
 					text = <"Strukturert målested">
-					description = <"Strukturert anatomisk lokalisering der målingen ble utført.">
+					description = <"Strukturerte detaljer om målestedet.">
 				>
 				["at0065"] = <
 					text = <"Menstruasjonssyklusdag">
-					description = <"Antall dager siden forrige normale menstruasjon startet.">
+					description = <"Nåværende dag i menstruasjonssyklusen.">
+					comment = <"Den første dagen av menstruasjonen anses å være dag 1 i hver menstruasjonssyklus.">
+				>
+				["at0066"] = <
+					text = <"Konfunderende faktorer">
+					description = <"Ytterligere problemstillinger eller faktorer som kan påvirke målingen av kroppstemperaturen og som ikke er dekket i andre felt.">
 				>
 			>
 		>
@@ -770,7 +944,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Temperatura">
-					description = <"La temperatura corporal medida (representa la temperatura de todo el cuerpo).">
+					description = <"*The measured temperature. (en)">
 				>
 				["at0020"] = <
 					text = <"*Protocol(en)">
@@ -778,7 +952,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					description = <"*Simple description about the site of measurement. (en)">
 				>
 				["at0022"] = <
 					text = <"Boca">
@@ -834,7 +1008,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"Descripción de estrés térmico">
-					description = <"Descripción de las condiciones que le suceden al sujeto que puede influenciar la temperatura corporal medida.">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
 				>
 				["at0043"] = <
 					text = <"Piel">
@@ -862,7 +1036,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"Dispositivo">
-					description = <"Detalles sobre el dispositivo usado para medir la temperatura corporal.">
+					description = <"*Details about the device used to measure body temperature. (en)">
 				>
 				["at0060"] = <
 					text = <"*Tinning(en)">
@@ -874,8 +1048,8 @@ ontology
 				>
 				["at0062"] = <
 					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
 				>
 				["at0063"] = <
 					text = <"*Comment(en)">
@@ -883,11 +1057,16 @@ ontology
 				>
 				["at0064"] = <
 					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					description = <"*Structured details about the location of measurement. (en)">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"Día del ciclo menstrual">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*DV_TEXT (en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
 				>
 			>
 		>
@@ -911,7 +1090,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"دما">
-					description = <"دمای اندازه گیری شده از بدن (به عنوان جایگزینی برای کل بدن)٬">
+					description = <"*The measured temperature. (en)">
 				>
 				["at0020"] = <
 					text = <"*Protocol(en)">
@@ -919,7 +1098,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					description = <"*Simple description about the site of measurement. (en)">
 				>
 				["at0022"] = <
 					text = <"ماه">
@@ -976,7 +1155,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"توصیف استرسهای گرمایی">
-					description = <"توصیف شرایط اعمال شده به شخص که ممکن است اندازه گیری دمای بدن فرد را تحت تاثیر قرار دهد">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
 				>
 				["at0043"] = <
 					text = <"پوست">
@@ -1004,7 +1183,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"تجهیز">
-					description = <"جزییاتی در موردتجهیزات استفاده شده در اندازه گیری دمای بدن">
+					description = <"*Details about the device used to measure body temperature. (en)">
 				>
 				["at0060"] = <
 					text = <"*Tinning(en)">
@@ -1016,8 +1195,8 @@ ontology
 				>
 				["at0062"] = <
 					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
 				>
 				["at0063"] = <
 					text = <"*Comment(en)">
@@ -1025,11 +1204,16 @@ ontology
 				>
 				["at0064"] = <
 					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					description = <"*Structured details about the location of measurement. (en)">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"*Day of menstrual cycle(en)">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*DV_TEXT (en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
 				>
 			>
 		>
@@ -1037,7 +1221,7 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Temperatura Corporal">
-					description = <"O valor para a temperatura corporal, com valor médio equivalente para o corpo inteiro.">
+					description = <"Registrar a temperatura aferida de uma pessoa - substituto para temperatura corporal central.">
 				>
 				["at0001"] = <
 					text = <"Single">
@@ -1048,32 +1232,32 @@ ontology
 					description = <"@ internal @">
 				>
 				["at0003"] = <
-					text = <"*Any event(en)">
-					description = <"*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)">
+					text = <"Qualquer evento">
+					description = <"Padrão, ponto indeterminado no tempo ou evento intervalar que pode ser explicitamente definido em um template ou em tempo de execução.">
 				>
 				["at0004"] = <
 					text = <"Temperatura">
-					description = <"A temperatura corporal aferida (média para o corpo inteiro).">
+					description = <"*The measured temperature. (en)">
 				>
 				["at0020"] = <
 					text = <"Protocol">
 					description = <"@ internal @">
 				>
 				["at0021"] = <
-					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					text = <"Local de aferição">
+					description = <"*Simple description about the site of measurement. (en)">
 				>
 				["at0022"] = <
 					text = <"Boca">
-					description = <"A temperatura é eferida no interior da boca.">
+					description = <"A temperatura é aferida no interior da boca.">
 				>
 				["at0023"] = <
 					text = <"Canal auditivo">
-					description = <"A temperatura é aferida dentro do canal auditivo do ouvido externo (conduto auditivo).">
+					description = <"A temperatura é aferida no canal auditivo externo.">
 				>
 				["at0024"] = <
 					text = <"Axilla">
-					description = <"A temperatura é aferida na pele da axila com o braço abaixado.">
+					description = <"A temperatura é aferida na pele da axila com o braço posicionado ao lado do corpo.">
 				>
 				["at0025"] = <
 					text = <"Reto">
@@ -1081,7 +1265,7 @@ ontology
 				>
 				["at0026"] = <
 					text = <"Nasofaringe">
-					description = <"A temperatura é aferida na parte nasal da faringe.">
+					description = <"A temperatura é aferida dentro da nasofaringe.">
 				>
 				["at0027"] = <
 					text = <"Bexiga">
@@ -1097,27 +1281,27 @@ ontology
 				>
 				["at0030"] = <
 					text = <"Exposição do corpo">
-					description = <"A situação térmica da pessoa que tem a sua temperatura aferida.">
+					description = <"O grau de exposição do indivíduo no momento da medição.">
 				>
 				["at0031"] = <
 					text = <"Despido">
 					description = <"Sem roupas, camisola ou capa.">
 				>
 				["at0032"] = <
-					text = <"Vestuário reduzido/camisola">
-					description = <"A pessoa está vestida por pouca roupa ou camisola considerado o vestuário necessário para as circunstâncias ambientais.">
+					text = <"Vestuário reduzido">
+					description = <"A pessoa está vestida com quantidade de roupa ou lençóis menor do que a apropriada para as circunstâncias ambientais.">
 				>
 				["at0033"] = <
 					text = <"Apropriadamente vestido">
-					description = <"A pessoa está vestida apropriadamente considerado o vestuário necessário para as circunstâncias ambientais.">
+					description = <"A pessoa está coberta por uma quantidade de roupa ou lençóis considerada apropriada para as circunstâncias ambientais.">
 				>
 				["at0034"] = <
 					text = <"Excessivamente vestido">
-					description = <"A pessoa está excessivamente vestida considerado o vestuário necessário para as circunstâncias ambientais.">
+					description = <"A pessoa está coberta por uma quantidade de roupas ou lençóis maior do que a apropriada para as circunstâncias ambientais.">
 				>
 				["at0041"] = <
-					text = <"Choque térmico">
-					description = <"Descrição das condições aplicadas ao sujeito que possa influenciar a medida de sua temperatura corporal.">
+					text = <"Descrição de estresse térmico">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
 				>
 				["at0043"] = <
 					text = <"Pele">
@@ -1125,19 +1309,19 @@ ontology
 				>
 				["at0051"] = <
 					text = <"Vagina">
-					description = <"A temperatura é afereida no interior da vagina.">
+					description = <"A temperatura é aferida no interior da vagina.">
 				>
 				["at0054"] = <
-					text = <"Esófago">
-					description = <"A temperatura é aferida no esófago.">
+					text = <"Esôfago">
+					description = <"A temperatura é aferida no esôfago.">
 				>
 				["at0055"] = <
-					text = <"Região Inguinal">
-					description = <"A temperatura é aferida na dobra da pele entre a região inguinal e a região abdominal.">
+					text = <"Região inguinal">
+					description = <"A temperatura é medida no sulco inguinal da pele entre a perna e a parede abdominal.">
 				>
 				["at0056"] = <
-					text = <"*Environmental conditions(en)">
-					description = <"*Details about the environmental conditions at the time of temperature measurement.(en)">
+					text = <"Condições ambientais">
+					description = <"Detalhes sobre as condições ambientais no momento da aferição de temperatura.">
 				>
 				["at0057"] = <
 					text = <"Esforço">
@@ -1145,32 +1329,37 @@ ontology
 				>
 				["at0059"] = <
 					text = <"Dispositivo">
-					description = <"Detalhes sobre o dispositivo utilizado para medir a temperatura corporal.">
+					description = <"*Details about the device used to measure body temperature. (en)">
 				>
 				["at0060"] = <
-					text = <"*Tinning(en)">
-					description = <"*Temperatur målt i tinningen over arteria temporalis.(en)">
+					text = <"Têmpora">
+					description = <"A temperatura é medida na têmpora, sobre a artéria temporal superficial.">
 				>
 				["at0061"] = <
-					text = <"*Panne(en)">
-					description = <"*Temperatur målt i pannen.(en)">
+					text = <"Testa">
+					description = <"A temperatura é aferida na testa.">
 				>
 				["at0062"] = <
-					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					text = <"Extensão">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
 				>
 				["at0063"] = <
-					text = <"*Comment(en)">
-					description = <"*Additional comment about the body temperature measurement not captured in other fields.(en)">
+					text = <"Comentário">
+					description = <"Comentário adicional sobre a aferição de temperatura não capturado em outros campos.">
 				>
 				["at0064"] = <
-					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					text = <"Localização estruturada de aferição">
+					description = <"*Structured details about the location of measurement. (en)">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"Dia do ciclo menstrual">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*DV_TEXT (en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
 				>
 			>
 		>
@@ -1194,7 +1383,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Temperature">
-					description = <"The measured body temperature (as a surrogate for the core of the body).">
+					description = <"The measured temperature.">
 				>
 				["at0020"] = <
 					text = <"Protocol">
@@ -1202,7 +1391,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"Location of measurement">
-					description = <"The anatomical site of measurement of the temperature.">
+					description = <"Simple description about the site of measurement.">
 				>
 				["at0022"] = <
 					text = <"Mouth">
@@ -1258,7 +1447,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"Description of thermal stress">
-					description = <"Description of the conditions applied to the subject that might influence their measured body temperature.">
+					description = <"Narrative description of the conditions applied to the subject that might influence their measured body temperature.">
 				>
 				["at0043"] = <
 					text = <"Skin">
@@ -1286,7 +1475,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"Device">
-					description = <"Details about the device use to measure body temperature.">
+					description = <"Details about the device used to measure body temperature.">
 				>
 				["at0060"] = <
 					text = <"Temple">
@@ -1298,8 +1487,8 @@ ontology
 				>
 				["at0062"] = <
 					text = <"Extension">
-					description = <"Additional information required to capture local content or to align with other reference models/formalisms.">
-					comment = <"e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
+					description = <"Additional information required to extend the model with local content or to align with other reference models or formalisms.">
+					comment = <"For example: local information requirements; or additional metadata to align with FHIR.">
 				>
 				["at0063"] = <
 					text = <"Comment">
@@ -1307,11 +1496,16 @@ ontology
 				>
 				["at0064"] = <
 					text = <"Structured measurement location">
-					description = <"Structured anatomical location of where the measurement was taken.">
+					description = <"Structured details about the location of measurement.">
 				>
 				["at0065"] = <
-					text = <"Current day of menstrual cycle">
-					description = <"Number of days since onset of last normal menstrual period.">
+					text = <"Day of menstrual cycle">
+					description = <"Current day of the menstrual cycle.">
+					comment = <"The first day of menstruation is considered to be Day 1 of each menstrual cycle.">
+				>
+				["at0066"] = <
+					text = <"Confounding factors">
+					description = <"Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields.">
 				>
 			>
 		>
@@ -1319,7 +1513,7 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Körpertemperatur">
-					description = <"Eine Messung der Körpertemperatur an einer bestimmten Stelle als Surrogat für den gesamten Körper der Person.">
+					description = <"Eine Messung der Körpertemperatur, als Surrogat für die Temperatur des gesamten Körper der Person.">
 				>
 				["at0001"] = <
 					text = <"Single">
@@ -1330,27 +1524,27 @@ ontology
 					description = <"@ internal @">
 				>
 				["at0003"] = <
-					text = <"*Any event(en)">
-					description = <"*Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.(en)">
+					text = <"Beliebiges Ereignis">
+					description = <"Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.">
 				>
 				["at0004"] = <
 					text = <"Temperatur">
-					description = <"Die gemessene Körpertemperatur (als Surrogat für den gesamten Körper).">
+					description = <"Die gemessene Körpertemperatur.">
 				>
 				["at0020"] = <
 					text = <"Protocol">
 					description = <"@ internal @">
 				>
 				["at0021"] = <
-					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					text = <"Lokalisation der Messung">
+					description = <"Einfache Beschreibung der Stelle der Messung.">
 				>
 				["at0022"] = <
 					text = <"Mund">
 					description = <"Messung der Temperatur im Mund.">
 				>
 				["at0023"] = <
-					text = <"Ohrenkanal">
+					text = <"Ohrkanal">
 					description = <"Messung der Temperatur innerhalb des äußeren Gehörgangs.">
 				>
 				["at0024"] = <
@@ -1375,18 +1569,18 @@ ontology
 				>
 				["at0029"] = <
 					text = <"Status">
-					description = <"Statusinformationen über die Person.">
+					description = <"Statusinformationen über den Patienten.">
 				>
 				["at0030"] = <
 					text = <"Körperexposition">
-					description = <"Die thermale Situation der Person, deren Temperatur gemessen wird.">
+					description = <"Der Expositionsgrad der Person, deren Temperatur gemessen wird.">
 				>
 				["at0031"] = <
 					text = <"Nackt">
 					description = <"Keine Kleidung, Bettzeug oder andere Bedeckung.">
 				>
 				["at0032"] = <
-					text = <"Verminderte Kleidung/Bettzeug">
+					text = <"Reduzierte Kleidung/Bettzeug">
 					description = <"Die Person wird bedeckt von einer geringeren Menge an Kleidung oder Bettzeug als für die Umgebungsbedingungen angemessen erscheint.">
 				>
 				["at0033"] = <
@@ -1418,8 +1612,8 @@ ontology
 					description = <"Messung der Temperatur in der inguinalen Hautfalte zwischen Bein und Abdominalwand.">
 				>
 				["at0056"] = <
-					text = <"*Environmental conditions(en)">
-					description = <"*Details about the environmental conditions at the time of temperature measurement.(en)">
+					text = <"Umgebungsbedingungen">
+					description = <"Details über die Umgebungsbedingungen zum Zeitpunkt der Temperaturmessung">
 				>
 				["at0057"] = <
 					text = <"Betätigung">
@@ -1430,29 +1624,34 @@ ontology
 					description = <"Details über das Gerät, das zur Temperaturmessung benutzt wurde.">
 				>
 				["at0060"] = <
-					text = <"*Tinning(en)">
-					description = <"*Temperatur målt i tinningen over arteria temporalis.(en)">
+					text = <"Schläfe">
+					description = <"Messung der Temperatur an der Schläfe, über der oberflächlichen Schläfenarterie.">
 				>
 				["at0061"] = <
-					text = <"*Panne(en)">
-					description = <"*Temperatur målt i pannen.(en)">
+					text = <"Stirn">
+					description = <"Messung der Temperatur auf der Stirn.">
 				>
 				["at0062"] = <
-					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					text = <"Erweiterung">
+					description = <"Zusätzliche Informationen zur Erfassung lokaler Inhalte oder Anpassung an andere Referenzmodelle/Formalismen.">
+					comment = <"Zum Beispiel: Lokaler Informationsbedarf oder zusätzliche Metadaten zur Anpassung an FHIR-Ressourcen.">
 				>
 				["at0063"] = <
-					text = <"*Comment(en)">
-					description = <"*Additional comment about the body temperature measurement not captured in other fields.(en)">
+					text = <"Kommentar">
+					description = <"Zusätzliche Informationen über die Körpertemperatur, die nicht in anderen Bereichen dargestellt wurden.">
 				>
 				["at0064"] = <
-					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					text = <"Strukturierte Lokalisation der Messung">
+					description = <"Strukturierte anatomische Lokalisation, an dem die Messung vorgenommen wurde.">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"Tag des Menstruationszyklus">
+					description = <"Aktueller Tag des Menstruationszyklus.">
+					comment = <"Der erste Tag der Menstruation gilt als Tag 1 jedes Menstruationszyklus.">
+				>
+				["at0066"] = <
+					text = <"Störfaktoren">
+					description = <"Zusätzliche Probleme oder Faktoren, die sich auf die Messung der Körpertemperatur auswirken können und in anderen Bereichen nicht dargestellt werden.">
 				>
 			>
 		>
@@ -1476,7 +1675,7 @@ ontology
 				>
 				["at0004"] = <
 					text = <"Temperatura">
-					description = <"La temperatura corporal medida (representa la temperatura de todo el cuerpo).">
+					description = <"*The measured temperature. (en)">
 				>
 				["at0020"] = <
 					text = <"*Protocol(en)">
@@ -1484,7 +1683,7 @@ ontology
 				>
 				["at0021"] = <
 					text = <"*Location of measurement(en)">
-					description = <"*The anatomical site of measurement of the temperature.(en)">
+					description = <"*Simple description about the site of measurement. (en)">
 				>
 				["at0022"] = <
 					text = <"Boca">
@@ -1540,7 +1739,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"Descripción de estrés térmico">
-					description = <"Descripción de las condiciones que le suceden al sujeto que puede influenciar la temperatura corporal medida.">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
 				>
 				["at0043"] = <
 					text = <"Piel">
@@ -1568,7 +1767,7 @@ ontology
 				>
 				["at0059"] = <
 					text = <"Dispositivo">
-					description = <"Detalles sobre el dispositivo usado para medir la temperatura corporal.">
+					description = <"*Details about the device used to measure body temperature. (en)">
 				>
 				["at0060"] = <
 					text = <"*Tinning(en)">
@@ -1580,8 +1779,8 @@ ontology
 				>
 				["at0062"] = <
 					text = <"*Extension(en)">
-					description = <"*Additional information required to capture local content or to align with other reference models/formalisms.(en)">
-					comment = <"*e.g. Local information requirements or additional metadata to align with FHIR or CIMI equivalents.(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
 				>
 				["at0063"] = <
 					text = <"*Comment(en)">
@@ -1589,11 +1788,1038 @@ ontology
 				>
 				["at0064"] = <
 					text = <"*Structured measurement location(en)">
-					description = <"*Structured anatomical location of where the measurement was taken.(en)">
+					description = <"*Structured details about the location of measurement. (en)">
 				>
 				["at0065"] = <
-					text = <"*Current day of menstrual cycle(en)">
-					description = <"*Number of days since onset of last normal menstrual period.(en)">
+					text = <"Día del ciclo menstrual">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*Confounding factors(en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
+				>
+			>
+		>
+		["sv"] = <
+			items = <
+				["at0000"] = <
+					text = <"Kroppstemperatur">
+					description = <"En registrering av kroppstemperaturen hos en individ som ett indirekt mått på kroppens kärntemperatur.">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"History">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"Ospecificerad händelse">
+					description = <"Ospecificerad standardhändelse vid en tidpunkt eller inom ett tidsintervall som explicit kan definieras i en mall eller genereras automatiskt av vissa IT-system.">
+				>
+				["at0004"] = <
+					text = <"Temperatur">
+					description = <"Den uppmätta temperaturen.">
+				>
+				["at0020"] = <
+					text = <"Protocol">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Mätplats">
+					description = <"Kortfattad beskrivning av den anatomiska lokalisationen för mätningen.">
+				>
+				["at0022"] = <
+					text = <"Mun">
+					description = <"Temperaturmätning i munnen.">
+				>
+				["at0023"] = <
+					text = <"Hörselgång">
+					description = <"Temperaturmätning i yttre hörselgången.">
+				>
+				["at0024"] = <
+					text = <"Axill">
+					description = <"Temperaturmätning i armhålan, med armen placerad längs med sidan.">
+				>
+				["at0025"] = <
+					text = <"Rektum">
+					description = <"Temperaturmätning i ändtarmen.">
+				>
+				["at0026"] = <
+					text = <"Nasofarynx">
+					description = <"Temperaturmätning i bakre delen av näshålan.">
+				>
+				["at0027"] = <
+					text = <"Urinblåsa">
+					description = <"Temperaturmätning i urinblåsan.">
+				>
+				["at0028"] = <
+					text = <"Intravaskulär">
+					description = <"Temperaturmätning i kärlsystemet.">
+				>
+				["at0029"] = <
+					text = <"Tillstånd">
+					description = <"Information om patientens tillstånd.">
+				>
+				["at0030"] = <
+					text = <"Kroppsexponering">
+					description = <"Graden av exponering av individens kropp vid tidpunkten för mätningen.">
+				>
+				["at0031"] = <
+					text = <"Naken">
+					description = <"Inga kläder, sängkläder eller filtar.">
+				>
+				["at0032"] = <
+					text = <"Minskad klädsel/sängkläder">
+					description = <"Individen är täckt av mindre kläder eller sängkläder än vad som bedöms vara lämpligt med hänsyn till miljöförhållandena.">
+				>
+				["at0033"] = <
+					text = <"Lämplig klädsel/sängkläder">
+					description = <"Individen är täckt av den mängd kläder eller sängkläder som bedöms vara lämplig med hänsyn till miljöförhållanden.">
+				>
+				["at0034"] = <
+					text = <"Ökad klädsel/sängkläder">
+					description = <"Individen är täckt av mer kläder eller sängkläder än vad som bedöms vara lämpligt med hänsyn till miljöförhållanden.">
+				>
+				["at0041"] = <
+					text = <"Beskrivning av termisk stress">
+					description = <"Beskrivning av de möjliga faktorer som kan påverka individens uppmätta kroppstemperatur.">
+				>
+				["at0043"] = <
+					text = <"Hud">
+					description = <"Temperaturmätning på exponerad hud.">
+				>
+				["at0051"] = <
+					text = <"Vagina">
+					description = <"Temperaturmätning i vagina.">
+				>
+				["at0054"] = <
+					text = <"Esofagus">
+					description = <"Temperaturmätning i matstrupen.">
+				>
+				["at0055"] = <
+					text = <"Ljumskveck">
+					description = <"Temperaturmätning i ljumskens hudveck mellan benet och bukväggen.">
+				>
+				["at0056"] = <
+					text = <"Miljöförhållanden">
+					description = <"Detaljer om miljöförhållanden vid tidpunkten för temperaturmätningen.">
+				>
+				["at0057"] = <
+					text = <"Ansträngningsgrad">
+					description = <"Uppgifter om individens fysiska ansträngningsgrad vid tidpunkten för temperaturmätningen.">
+				>
+				["at0059"] = <
+					text = <"Utrustning">
+					description = <"Beskrivning av den utrustning som används för att mäta kroppstemperaturen.">
+				>
+				["at0060"] = <
+					text = <"Tinning">
+					description = <"Temperaturmätning vid tinningen, över den ytliga tinningartären.">
+				>
+				["at0061"] = <
+					text = <"Panna">
+					description = <"Temperaturmätning på pannan.">
+				>
+				["at0062"] = <
+					text = <"Tilläggsinformation">
+					description = <"Plats för tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.">
+					comment = <"Exempelvis lokala informationskrav eller metadata för anpassning till FHIR-motsvarigheter.">
+				>
+				["at0063"] = <
+					text = <"Kommentar">
+					description = <"Kommentarer avseende mätningen av kroppstemperaturen som inte beskrivs i övriga datafält.">
+				>
+				["at0064"] = <
+					text = <"Strukturerad mätplats">
+					description = <"Strukturerad beskrivning av den anatomiska lokalisationen för mätningen.">
+				>
+				["at0065"] = <
+					text = <"Dag i menstruationscykeln">
+					description = <"Nuvarande dag i menstruationscykeln.">
+					comment = <"Den första dagen av menstruationen anses vara dag 1 i menstruationscykeln.">
+				>
+				["at0066"] = <
+					text = <"Möjliga felkällor">
+					description = <"Beskrivning av faktorer och felkällor som kan påverka bedömningen av mätningen av kroppstemperaturen och som inte beskrivs i övriga datafält.">
+				>
+			>
+		>
+		["ja"] = <
+			items = <
+				["at0000"] = <
+					text = <"体温">
+					description = <"測定対象の個人の深部体温の代替として測定された体温">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"History">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"任意のイベント">
+					description = <"デフォルトではテンプレートや実行時に明示的に定義される特定されない時点あるいは一定の間隔のイベント">
+				>
+				["at0004"] = <
+					text = <"体温">
+					description = <"計測された体温">
+				>
+				["at0020"] = <
+					text = <"Protocol">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"計測部位">
+					description = <"*Simple description about the site of measurement.(en)">
+				>
+				["at0022"] = <
+					text = <"口腔">
+					description = <"口腔内で計測された温度">
+				>
+				["at0023"] = <
+					text = <"外耳道">
+					description = <"外耳道内で計測された温度。">
+				>
+				["at0024"] = <
+					text = <"腋窩">
+					description = <"腕を脇につけた状態で測定された腋窩の皮膚から計測された温度。">
+				>
+				["at0025"] = <
+					text = <"直腸">
+					description = <"直腸内で計測された温度。">
+				>
+				["at0026"] = <
+					text = <"鼻咽頭">
+					description = <"鼻咽頭内で計測された温度。">
+				>
+				["at0027"] = <
+					text = <"膀胱">
+					description = <"膀胱内で計測された温度">
+				>
+				["at0028"] = <
+					text = <"血管内">
+					description = <"血管系の内部で計測された温度。">
+				>
+				["at0029"] = <
+					text = <"状態">
+					description = <"患者の状態についての情報">
+				>
+				["at0030"] = <
+					text = <"身体暴露">
+					description = <"体温を計測した際の対象個人の露出状況">
+				>
+				["at0031"] = <
+					text = <"裸体">
+					description = <"着衣、寝具や被服がない状態">
+				>
+				["at0032"] = <
+					text = <"着衣や寝具が減らされている状態">
+					description = <"計測対象が周辺環境として適切と見なされるよりも少ない着衣や寝具に覆われた状態">
+				>
+				["at0033"] = <
+					text = <"適切な着衣、寝具が与えられている状態">
+					description = <"計測対象者が着衣や寝具が周囲の環境として適切と考えられる量で覆われている状態">
+				>
+				["at0034"] = <
+					text = <"過剰な着衣や寝具">
+					description = <"計測対象者が環境として適切であると考えられる量よりも多くの着衣や寝具で覆われている状態。">
+				>
+				["at0041"] = <
+					text = <"熱応力についての記載">
+					description = <"計測された体温に影響を与えうる対象個人の状況についての叙述的記録">
+				>
+				["at0043"] = <
+					text = <"皮膚">
+					description = <"露出された皮膚で計測された温度。">
+				>
+				["at0051"] = <
+					text = <"膣">
+					description = <"膣内で計測された温度。">
+				>
+				["at0054"] = <
+					text = <"食道">
+					description = <"食道内で計測された温度。">
+				>
+				["at0055"] = <
+					text = <"鼠径ひだ状皮膚">
+					description = <"歌詞と腹壁の間にある鼠径ひだ状皮膚で計測された温度。">
+				>
+				["at0056"] = <
+					text = <"環境条件">
+					description = <"体温を計測した時点での環境条件についての詳細。">
+				>
+				["at0057"] = <
+					text = <"労作">
+					description = <"体温を計測した時点での労作状態についての詳細">
+				>
+				["at0059"] = <
+					text = <"機器">
+					description = <"*Details about the device used to measure body temperature.(en)">
+				>
+				["at0060"] = <
+					text = <"*Temple(en)">
+					description = <"*Temperature is measured at the temple, over the superficial temporal artery.(en)">
+				>
+				["at0061"] = <
+					text = <"*Forehead(en)">
+					description = <"*Temperature is measured on the forehead.(en)">
+				>
+				["at0062"] = <
+					text = <"*Extension(en)">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms.(en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR.(en)">
+				>
+				["at0063"] = <
+					text = <"コメント">
+					description = <"他のフィールドで記録されない体温についての追加コメント">
+				>
+				["at0064"] = <
+					text = <"*Structured measurement location(en)">
+					description = <"*Structured details about the location of measurement.(en)">
+				>
+				["at0065"] = <
+					text = <"月経周期の日">
+					description = <"月経周期における現在の日">
+					comment = <"月経初日をそれぞれの月経周期で1日目と考える。">
+				>
+				["at0066"] = <
+					text = <"*Confounding factors(en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields.(en)">
+				>
+			>
+		>
+		["fi"] = <
+			items = <
+				["at0000"] = <
+					text = <"Kehon lämpö">
+					description = <"Kehon lämpötilan mittaus, joka toimii korvikkeena henkilön ydinlämpötilalle.">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"History">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"Mikä tahansa tapahtuma">
+					description = <"Oletusarvoinen, määrittämättömänä ajanhetkenä tai ajanjaksolla ilmenevä tapahtuma, joka voi olla määritetty tarkasti jossakin mallissa tai suorituksen aikana.">
+				>
+				["at0004"] = <
+					text = <"Kehon lämpö">
+					description = <"*The measured temperature.(en)">
+				>
+				["at0020"] = <
+					text = <"Protocol">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Mittauskohta">
+					description = <"*Simple description about the site of measurement.(en)">
+				>
+				["at0022"] = <
+					text = <"Suu">
+					description = <"Kehon lämpö mitataan suusta.">
+				>
+				["at0023"] = <
+					text = <"Korvakäytävästä">
+					description = <"Kehon lämpö mitataan korvakäytävästä.">
+				>
+				["at0024"] = <
+					text = <"Kainalo">
+					description = <"Kehon lämpö mitataan kainalon iholta käsivarren ollessa kyljen myötäisesti.">
+				>
+				["at0025"] = <
+					text = <"Peräsuoli">
+					description = <"Kehon lämpö mitataan peräsuolesta.">
+				>
+				["at0026"] = <
+					text = <"Nenänielu">
+					description = <"Kehon lämpö mitataan nenänielusta.">
+				>
+				["at0027"] = <
+					text = <"Virtsarakko">
+					description = <"Kehon lämpö mitataan virtsarakosta.">
+				>
+				["at0028"] = <
+					text = <"Suonensisäinen">
+					description = <"Kehon lämpö mitataan suonensisäisesti.">
+				>
+				["at0029"] = <
+					text = <"Tila">
+					description = <"Tieto potilaan tilasta.">
+				>
+				["at0030"] = <
+					text = <"Kehon paljaus">
+					description = <"Henkilön kehon paljaus mittaushetkellä.">
+				>
+				["at0031"] = <
+					text = <"Alaston">
+					description = <"Ei vaatteita, vuodevaatteita eikä peittoja.">
+				>
+				["at0032"] = <
+					text = <"Tavallista vähemmän vaatteita/vuodevaatteita">
+					description = <"Henkilöllä on päällään vähemmän vaatteita tai vuodevaatteita, kuin ympäristöolosuhteisiin nähden olisi suotavaa.">
+				>
+				["at0033"] = <
+					text = <"Asianmukaisesti vaatteita/vuodevaatteita">
+					description = <"Henkilöllä on päällään ympäristöolosuhteisiin nähden asianmukaisesti vaatteita tai vuodevaatteita.">
+				>
+				["at0034"] = <
+					text = <"Tavallista enemmän vaatteita/vuodevaatteita">
+					description = <"Henkilöllä on päällään enemmän vaatteita tai vuodevaatteita, kuin ympäristöolosuhteisiin nähden olisi suotavaa.">
+				>
+				["at0041"] = <
+					text = <"Lämpöstressin kuvaus">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature.(en)">
+				>
+				["at0043"] = <
+					text = <"Iho">
+					description = <"Lämpötila mitataan paljaalta iholta.">
+				>
+				["at0051"] = <
+					text = <"Emätin">
+					description = <"Kehon lämpö mitataan emättimestä.">
+				>
+				["at0054"] = <
+					text = <"Ruokatorvi">
+					description = <"Kehon lämpö mitataan ruokatorvesta.">
+				>
+				["at0055"] = <
+					text = <"Nivustaive">
+					description = <"Kehon lämpö mitataan jalan ja vatsanpeitteiden välissä olevasta nivuspoimusta.">
+				>
+				["at0056"] = <
+					text = <"Ympäristöolosuhteet">
+					description = <"Tiedot ympäristöolosuhteista kehon lämmön mittaushetkellä.">
+				>
+				["at0057"] = <
+					text = <"Rasitus">
+					description = <"Tiedot rasituksesta, jolle henkilö altistuu kehon lämmön mittaushetkellä.">
+				>
+				["at0059"] = <
+					text = <"Laite">
+					description = <"*Details about the device used to measure body temperature.(en)">
+				>
+				["at0060"] = <
+					text = <"Ohimo">
+					description = <"Kehon lämpö mitataan ohimolta, pinnallisen ohimovaltimon päältä.">
+				>
+				["at0061"] = <
+					text = <"Otsa">
+					description = <"Kehon lämpö mitataan otsalta.">
+				>
+				["at0062"] = <
+					text = <"Laajennus">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms.(en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR.(en)">
+				>
+				["at0063"] = <
+					text = <"Kommentti">
+					description = <"Kehon lämmön mittauksen kertomusmuodossa olevat lisätiedot, joita ei voida ilmoittaa muissa kentissä.">
+				>
+				["at0064"] = <
+					text = <"Rakenteellinen mittauskohta">
+					description = <"*Structured details about the location of measurement.(en)">
+				>
+				["at0065"] = <
+					text = <"Kuukautiskierron päivä">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle.(en)">
+				>
+				["at0066"] = <
+					text = <"Sekoittavat tekijät">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields.(en)">
+				>
+			>
+		>
+		["it"] = <
+			items = <
+				["at0000"] = <
+					text = <"Temperatura corporea">
+					description = <"Una misura della temperatura corporea, che è un surrogato della temperatura corporea del corpo centrale dell'individuo. ">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"History">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"Qualsiasi evento">
+					description = <"Evento predefinito, non specificato nel tempo o nell'intervallo di tempo, che può essere definito esplicitamente in un modello o in fase di esecuzione.">
+				>
+				["at0004"] = <
+					text = <"Temperatura">
+					description = <"*The measured temperature. (en)">
+				>
+				["at0020"] = <
+					text = <"Protocol">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Posizione della misura">
+					description = <"*Simple description about the site of measurement. (en)">
+				>
+				["at0022"] = <
+					text = <"Bocca">
+					description = <"La temperatura viene misurata all'interno della bocca.">
+				>
+				["at0023"] = <
+					text = <"Canale uditivo">
+					description = <"La temperatura viene misurata dall'interno del canale uditivo esterno.">
+				>
+				["at0024"] = <
+					text = <"Ascella">
+					description = <"La temperatura viene misurata dalla pelle dell'ascella con il braccio posizionato lateralmente.">
+				>
+				["at0025"] = <
+					text = <"Retto">
+					description = <"Temperatura misurata all'interno del retto. ">
+				>
+				["at0026"] = <
+					text = <"Rinofaringe">
+					description = <"La temperatura viene misurata all'interno del rinofaringe.">
+				>
+				["at0027"] = <
+					text = <"Vescica urinaria">
+					description = <"La temperatura viene misurata nella vescica urinaria.">
+				>
+				["at0028"] = <
+					text = <"Intravascolare">
+					description = <"La temperatura viene misurata all'interno del sistema vascolare.">
+				>
+				["at0029"] = <
+					text = <"Stato">
+					description = <"Informazioni sullo stato del paziente.">
+				>
+				["at0030"] = <
+					text = <"Esposizione corporale">
+					description = <"Il grado di esposizione dell'individuo al momento della misurazione.">
+				>
+				["at0031"] = <
+					text = <"Nudo">
+					description = <"Nessun abbigliamento, biancheria da letto o copertura.">
+				>
+				["at0032"] = <
+					text = <"Abbigliamento/biancheria da letto ridotta">
+					description = <"La persona è coperta da una quantità di indumenti o biancheria da letto inferiore a quella ritenuta appropriata per le circostanze ambientali. ">
+				>
+				["at0033"] = <
+					text = <"Abbigliamento/biancheria da letto appropriata">
+					description = <"La persona è coperta da una quantità di indumenti o biancheria da letto ritenuta adeguata alle circostanze ambientali. ">
+				>
+				["at0034"] = <
+					text = <"Abbigliamento/biancheria da letto maggiorata">
+					description = <"La persona è coperta da una quantità maggiore di indumenti o biancheria da letto rispetto a quanto ritenuto appropriato per le circostanze ambientali.">
+				>
+				["at0041"] = <
+					text = <"Descrizione dello stress termico">
+					description = <"*Narrative description of the conditions applied to the subject that might influence their measured body temperature. (en)">
+				>
+				["at0043"] = <
+					text = <"Pelle">
+					description = <"La temperatura viene misurata dalla pelle esposta.">
+				>
+				["at0051"] = <
+					text = <"Vagina">
+					description = <"La temperatura viene misurata all'interno della vagina.">
+				>
+				["at0054"] = <
+					text = <"Esofago">
+					description = <"La temperatura viene misurata all'interno dell'esofago.">
+				>
+				["at0055"] = <
+					text = <"Piega della pelle inguinale">
+					description = <"La temperatura viene misurata nella piega inguinale della pelle tra la gamba e la parete addominale.">
+				>
+				["at0056"] = <
+					text = <"Condizioni ambientali">
+					description = <"Dettagli sulle condizioni ambientali al momento della misurazione della temperatura.">
+				>
+				["at0057"] = <
+					text = <"Sforzo">
+					description = <"Dettagli sullo sforzo della persona al momento della misurazione della temperatura.">
+				>
+				["at0059"] = <
+					text = <"Dispositivo">
+					description = <"*Details about the device used to measure body temperature. (en)">
+				>
+				["at0060"] = <
+					text = <"Tempie">
+					description = <"La temperatura viene misurata alle tempie, sopra l'arteria temporale superficiale.">
+				>
+				["at0061"] = <
+					text = <"Fronte">
+					description = <"La temperatura viene misurata sulla fronte. ">
+				>
+				["at0062"] = <
+					text = <"Estensione">
+					description = <"*Additional information required to extend the model with local content or to align with other reference models or formalisms. (en)">
+					comment = <"*For example: local information requirements; or additional metadata to align with FHIR. (en)">
+				>
+				["at0063"] = <
+					text = <"Commento">
+					description = <"Commento aggiuntivo sulla misurazione della temperatura corporea non catturato in altri campi.">
+				>
+				["at0064"] = <
+					text = <"Luogo di misura strutturato">
+					description = <"*Structured details about the location of measurement. (en)">
+				>
+				["at0065"] = <
+					text = <"Giorno del ciclo mestruale)">
+					description = <"*Current day of the menstrual cycle.(en)">
+					comment = <"*The first day of menstruation is considered to be Day 1 of each menstrual cycle. (en)">
+				>
+				["at0066"] = <
+					text = <"*Confounding factors(en)">
+					description = <"*Additional issues or factors that may impact on the measurement of body temperature, not captured in other fields. (en)">
+				>
+			>
+		>
+		["nl"] = <
+			items = <
+				["at0000"] = <
+					text = <"Lichaamstemperatuur">
+					description = <"Een meting van de lichaamstemperatuur, wat een surrogaat is van de kerntemperatuur van het lichaam van een individu.">
+				>
+				["at0001"] = <
+					text = <"*Tree(en)">
+					description = <"*@ internal @(en)">
+				>
+				["at0002"] = <
+					text = <"*History(en)">
+					description = <"*@ internal @(en)">
+				>
+				["at0003"] = <
+					text = <"Elke gebeurtenis">
+					description = <"Standaard, ongespecificeerd punt in de tijd, of een interval gebeurtenis, die expliciet gedefinieerd kan worden in een template, of terwijl de applicatie loopt.">
+				>
+				["at0004"] = <
+					text = <"Temperatuur">
+					description = <"De gemeten lichaamstemperatuur (als surrogaat van de kerntemperatuur van het lichaam).">
+				>
+				["at0020"] = <
+					text = <"*Protocol(en)">
+					description = <"*@ internal @(en)">
+				>
+				["at0021"] = <
+					text = <"Locatie van de meting">
+					description = <"Eenvoudige beschrijving van de locatie van de meting.">
+				>
+				["at0022"] = <
+					text = <"Mond">
+					description = <"Temperatuur is gemeten in de mond.">
+				>
+				["at0023"] = <
+					text = <"Gehoorgang">
+					description = <"Temperatuur is gemeten in de externe gehoorgang.">
+				>
+				["at0024"] = <
+					text = <"Axilla">
+					description = <"Temperatuur is gemeten op de huid van de axilla met de arm langs het lichaam naar beneden.">
+				>
+				["at0025"] = <
+					text = <"Rectum">
+					description = <"Temperatuur gemeten in het rectum.">
+				>
+				["at0026"] = <
+					text = <"Nasopharynx">
+					description = <"De temperatuur is gemeten in de nasopharynx.">
+				>
+				["at0027"] = <
+					text = <"Urineblaas">
+					description = <"De temperatuur is gemeten in de urineblaas.">
+				>
+				["at0028"] = <
+					text = <"Intravasculair">
+					description = <"Temperatuur is gemeten in het vaatstelsel.">
+				>
+				["at0029"] = <
+					text = <"Toestand">
+					description = <"Informatie over de toestand van de patiënt.">
+				>
+				["at0030"] = <
+					text = <"Ontbloting">
+					description = <"In hoeverre het individu ontbloot is op het moment van meten.">
+				>
+				["at0031"] = <
+					text = <"Naakt">
+					description = <"Geen kleding, onderkleding of bedekking.">
+				>
+				["at0032"] = <
+					text = <"Beperkte kleding.">
+					description = <"De persoon is bedekt door minder kleding dan gepast zou zijn voor de omgevings omstandigheden.">
+				>
+				["at0033"] = <
+					text = <"Gepaste kleding">
+					description = <"De persoon is bedekt door een hoeveelheid kleding die gepast is voor de omgevingsomstandigheden.">
+				>
+				["at0034"] = <
+					text = <"Extra kleding">
+					description = <"De persoon is bedekt door meer kleding vergeleken dan passend is voor de omgevingsomstandigheden.">
+				>
+				["at0041"] = <
+					text = <"Beschrijving van de temperatuur stress">
+					description = <"Verhalende beschrijving van de omstandigheden waaronder het individu geplaatst is die invloed hebben op de lichaamstemperatuur.">
+				>
+				["at0043"] = <
+					text = <"Huid">
+					description = <"De temperatuur is gemeten op de ontblote huid.">
+				>
+				["at0051"] = <
+					text = <"Vagina">
+					description = <"Temperatuur is gemeten in de de vagina.">
+				>
+				["at0054"] = <
+					text = <"Oesophagus">
+					description = <"Temperatuur is gemeten in de oesophagus.">
+				>
+				["at0055"] = <
+					text = <"Liesplooi">
+					description = <"Temperatuur is gemeten in de liesplooi tussen het been en de buikwand.">
+				>
+				["at0056"] = <
+					text = <"Omgevingsfactoren">
+					description = <"Gegevens over de omgevingsfactoren op het moment van de meten van de temperatuur.">
+				>
+				["at0057"] = <
+					text = <"Inspannign">
+					description = <"Gegevens over de inspanning van de persoon op het moment van de meting van de temperatuur.">
+				>
+				["at0059"] = <
+					text = <"Apparaat">
+					description = <"Gegevens van het apparaat dat gebruikt is voor het meten van de lichaamstemperatuur.">
+				>
+				["at0060"] = <
+					text = <"Slaap">
+					description = <"Temperatuur is gemeten op de slaap, boven de arteria temporalis superficialis.">
+				>
+				["at0061"] = <
+					text = <"Voorhoofd">
+					description = <"De temperatuur is gemeten op het voorhoofd.">
+				>
+				["at0062"] = <
+					text = <"Uitbreiding">
+					description = <"Aanvullende informatie benodigd voor het ondervangen van lokale eisen of om te verbinden met andere referentiemodellen/formalismen.">
+					comment = <"Bijvoorbeeld: lokale informatie-eisen of extra metadata om te verbinden met FHIR.">
+				>
+				["at0063"] = <
+					text = <"Opmerking">
+					description = <"Extra opmerking over de lichaamstemperatuurmeting die niet gedekt wordt door andere velden.">
+				>
+				["at0064"] = <
+					text = <"Gestructureerde meetlocatie">
+					description = <"Gestructureerde gegevens over de locatie van meting.">
+				>
+				["at0065"] = <
+					text = <"Dag van de menstruele cyclus">
+					description = <"Huidige dag van de menstruele cyclus.">
+					comment = <"De eerste dag van menstruatie wordt beschouwd als dag 1 van elke menstruele cyclus.">
+				>
+				["at0066"] = <
+					text = <"Beïnvloedende factoren">
+					description = <"Additionele problemen of factoren die invloed kunnen hebben op de meting van de lichaamstemperatuur, niet gedekt door andere velden.">
+				>
+			>
+		>
+		["el"] = <
+			items = <
+				["at0000"] = <
+					text = <"Θερμοκρασία σώματος">
+					description = <"Μια μέτρηση της θερμοκρασίας του σώματος, η οποία είναι ένα υποκατάστατο για τη βασική θερμοκρασία του σώματος του ατόμου.">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"History">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"Συμβάν διαστήματος">
+					description = <"Προεπιλεγμένο, απροσδιόριστο χρονικό σημείο ή συμβάν διαστήματος που μπορεί να ορίζεται ρητά σε ένα πρότυπο ή κατά το χρόνο εκτέλεσης.">
+				>
+				["at0004"] = <
+					text = <"Θερμοκρασία">
+					description = <"Η μετρούμενη θερμοκρασία.">
+				>
+				["at0020"] = <
+					text = <"Protocol">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Θέση μέτρησης">
+					description = <"Απλή περιγραφή σχετικά με τον τόπο μέτρησης.">
+				>
+				["at0022"] = <
+					text = <"Στοματική κοιλότητα">
+					description = <"Η θερμοκρασία μετράται μέσα στο στόμα">
+				>
+				["at0023"] = <
+					text = <"Ακουστικού">
+					description = <"Η θερμοκρασία μετράται μέσα από τον εξωτερικό ακουστικό πόρο.">
+				>
+				["at0024"] = <
+					text = <"Μασχάλη">
+					description = <"Η θερμοκρασία μετράται από το δέρμα της μασχάλης με τον βραχίονα τοποθετημένο στο πλάι">
+				>
+				["at0025"] = <
+					text = <"Ορθό">
+					description = <"Θερμοκρασία μετρούμενη εντός του ορθού.">
+				>
+				["at0026"] = <
+					text = <"Ρινοφαρυγγική κοιλότητα">
+					description = <"Η θερμοκρασία μετράται μέσα στο ρινοφάρυγγα.">
+				>
+				["at0027"] = <
+					text = <"Ουροδόχος κύστη">
+					description = <"Η θερμοκρασία μετράται στην ουροδόχο κύστη.">
+				>
+				["at0028"] = <
+					text = <"Ενδαγγειακή">
+					description = <"Η θερμοκρασία μετράται εντός του αγγειακού συστήματος.">
+				>
+				["at0029"] = <
+					text = <"Κατάσταση">
+					description = <"Αναφέρετε πληροφορίες σχετικά με τον ασθενή">
+				>
+				["at0030"] = <
+					text = <"Βαθμός έκθεσης σώματος">
+					description = <"Ο βαθμός έκθεσης του ατόμου κατά τη στιγμή της μέτρησης.">
+				>
+				["at0031"] = <
+					text = <"Γυμνισμός">
+					description = <"Δεν υπάρχουν ρούχα, κλινοσκεπάσματα ή κάλυμμα.">
+				>
+				["at0032"] = <
+					text = <"Μειωμένος ρουχισμός/κλινοσκεπάσματα">
+					description = <"Το άτομο καλύπτεται από μικρότερη ποσότητα ρουχισμού ή κλινοστρωμνής από ό, τι κρίνεται κατάλληλο για τις περιβαλλοντικές συνθήκες.">
+				>
+				["at0033"] = <
+					text = <"Κατάλληλος ρουχισμός/κλινοσκεπάσματα">
+					description = <"Το άτομο καλύπτεται από ποσότητα ρουχισμού ή κλινοστρωμνής που κρίνεται κατάλληλη για τις περιβαλλοντικές συνθήκες.">
+				>
+				["at0034"] = <
+					text = <"Αυξημένα ρούχα/κλινοσκεπάσματα">
+					description = <"Το άτομο καλύπτεται από αυξημένη ποσότητα ρουχισμού ή κλινοστρωμνής από ό, τι κρίνεται κατάλληλο για τις περιβαλλοντικές συνθήκες.">
+				>
+				["at0041"] = <
+					text = <"Περιγραφή της θερμικής καταπόνησης">
+					description = <"Αφηγηματική περιγραφή των συνθηκών που εφαρμόζονται στο υποκείμενο και ενδέχεται να επηρεάσουν τη μετρούμενη θερμοκρασία του σώματός του.">
+				>
+				["at0043"] = <
+					text = <"Δέρμα">
+					description = <"Η θερμοκρασία μετράται από το εκτεθειμένο δέρμα.">
+				>
+				["at0051"] = <
+					text = <"Κολπική κοιλότητα">
+					description = <"Η θερμοκρασία μετράται μέσα στον κόλπο.">
+				>
+				["at0054"] = <
+					text = <"Οισοφάγος">
+					description = <"Η ιδιοσυγκρασία μετράται εντός του οισοφάγου.">
+				>
+				["at0055"] = <
+					text = <"Βουβωνική πτυχή του δέρματος">
+					description = <"Η θερμοκρασία μετράται στην πτυχή του βουβωνικού δέρματος μεταξύ του ποδιού και του κοιλιακού τοιχώματος">
+				>
+				["at0056"] = <
+					text = <"Περιβαλλοντικές συνθήκες">
+					description = <"Λεπτομέρειες σχετικά με τις περιβαλλοντικές συνθήκες κατά τη στιγμή της μέτρησης της θερμοκρασίας.">
+				>
+				["at0057"] = <
+					text = <"Άσκηση του ατόμου">
+					description = <"Λεπτομέρειες σχετικά με την άσκηση του ατόμου κατά τη στιγμή της μέτρησης της θερμοκρασίας.">
+				>
+				["at0059"] = <
+					text = <"Συσκευή μέτρησης">
+					description = <"Λεπτομέρειες σχετικά με τη συσκευή που χρησιμοποιείται για τη μέτρηση της θερμοκρασίας του σώματος.">
+				>
+				["at0060"] = <
+					text = <"Κροταφικός λοβός">
+					description = <"Η θερμοκρασία μετριέται στο κρόταφο, πάνω από την επιφανειακή κροταφική αρτηρία.">
+				>
+				["at0061"] = <
+					text = <"Μέτωπο">
+					description = <"Η θερμοκρασία μετράται στο μέτωπο.">
+				>
+				["at0062"] = <
+					text = <"Επέκταση">
+					description = <"Πρόσθετες πληροφορίες που απαιτούνται για την επέκταση του μοντέλου με τοπικό περιεχόμενο ή για την ευθυγράμμιση με άλλα μοντέλα αναφοράς ή φορμαλισμούς.">
+					comment = <"Για παράδειγμα: απαιτήσεις τοπικών πληροφοριών· ή πρόσθετα μεταδεδομένα για ευθυγράμμιση με το FHIR">
+				>
+				["at0063"] = <
+					text = <"Σχόλιο">
+					description = <"Πρόσθετο σχόλιο σχετικά με τη μέτρηση της θερμοκρασίας του σώματος που δεν αποτυπώνεται σε άλλους τομείς">
+				>
+				["at0064"] = <
+					text = <"Δομημένη τοποθεσία μέτρησης">
+					description = <"Δομημένες λεπτομέρειες σχετικά με τη θέση της μέτρησης.">
+				>
+				["at0065"] = <
+					text = <"Ημέρα του εμμηνορροϊκού κύκλου">
+					description = <"Τρέχουσα ημέρα του εμμηνορροϊκού κύκλου.">
+					comment = <"Η πρώτη ημέρα της εμμήνου ρύσεως θεωρείται η Ημέρα 1 κάθε εμμηνορροϊκού κύκλου.">
+				>
+				["at0066"] = <
+					text = <"Συγχυτικοί παράγοντες">
+					description = <"Πρόσθετα ζητήματα ή παράγοντες που μπορεί να επηρεάσουν τη μέτρηση της θερμοκρασίας του σώματος, που δεν αποτυπώνονται σε άλλα πεδία.">
+				>
+			>
+		>
+		["ca"] = <
+			items = <
+				["at0000"] = <
+					text = <"Temperatura corporal">
+					description = <"Mesura de la temperatura corporal, que és un substitut de la temperatura central del pacient.">
+				>
+				["at0001"] = <
+					text = <"Tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"History">
+					description = <"@ internal @">
+				>
+				["at0003"] = <
+					text = <"Qualsevol esdeveniment">
+					description = <"Esdeveniment en un interval o moment no especificat, que es pot definir de manera explícita en una plantilla o en temps d'execució.">
+				>
+				["at0004"] = <
+					text = <"Temperatura">
+					description = <"La temperatura mesurada.">
+				>
+				["at0020"] = <
+					text = <"Protocol">
+					description = <"@ internal @">
+				>
+				["at0021"] = <
+					text = <"Lloc del mesurament">
+					description = <"Descripció senzilla sobre el lloc de mesura de la temperatura.">
+				>
+				["at0022"] = <
+					text = <"Boca">
+					description = <"La temperatura es mesura dins de la cavitat bucal.">
+				>
+				["at0023"] = <
+					text = <"Canal auditiu">
+					description = <"La temperatura es mesura des de l'interior del canal auditiu extern.">
+				>
+				["at0024"] = <
+					text = <"Axil·la">
+					description = <"La temperatura es mesura al buit axil·lar amb el braç posicionat al costat del cos.">
+				>
+				["at0025"] = <
+					text = <"Recte">
+					description = <"Mesurament de la temperatura pel recte.">
+				>
+				["at0026"] = <
+					text = <"Nasofaringe">
+					description = <"La temperatura es mesura dins de la nasofaringe.">
+				>
+				["at0027"] = <
+					text = <"Bufeta urinària">
+					description = <"La temperatura es mesura en la bufeta urinària.">
+				>
+				["at0028"] = <
+					text = <"Intravascular">
+					description = <"La temperatura es mesura dins del sistema vascular.">
+				>
+				["at0029"] = <
+					text = <"Estat">
+					description = <"Informació sobre el pacient.">
+				>
+				["at0030"] = <
+					text = <"Exposició corporal">
+					description = <"El grau d'exposició del pacient en el moment del mesurament.">
+				>
+				["at0031"] = <
+					text = <"Nu/a">
+					description = <"Sense roba, llençols ni cobertures.">
+				>
+				["at0032"] = <
+					text = <"Indumentària/roba de llit reduïda">
+					description = <"La persona es troba coberta per una quantitat d'indumentària o roba de llit inferior a la que es considera adequada per a les circumstàncies ambientals.">
+				>
+				["at0033"] = <
+					text = <"Indumentària/roba de llit adequada">
+					description = <"La persona es troba coberta amb una quantitat dʻindumentària o roba de llit que es considera adequada per a les circumstàncies ambientals.">
+				>
+				["at0034"] = <
+					text = <"Indumentària/roba de llit incrementada">
+					description = <"La persona es troba coberta per una quantitat d'indumentària o roba de llit superior a la que es considera adequada per a les circumstàncies ambientals.">
+				>
+				["at0041"] = <
+					text = <"Descripció d'estrès tèrmic">
+					description = <"Descripció narrativa de les condicions aplicades al pacient que podrien influir en el mesurament de la temperatura corporal.">
+				>
+				["at0043"] = <
+					text = <"Pell">
+					description = <"La temperatura es mesura sobre la pell exposada.">
+				>
+				["at0051"] = <
+					text = <"Vagina">
+					description = <"La temperatura es mesura dins de la vagina.">
+				>
+				["at0054"] = <
+					text = <"Esòfag">
+					description = <"La temperatura es mesura dins de l'esòfag.">
+				>
+				["at0055"] = <
+					text = <"Plec inguinal">
+					description = <"La temperatura es mesura al plec inguinal entre la cuixa i la paret abdominal.">
+				>
+				["at0056"] = <
+					text = <"Condicions ambientals">
+					description = <"Detalls sobre les condicions ambientals al moment del mesurament de la temperatura.">
+				>
+				["at0057"] = <
+					text = <"Activitat física">
+					description = <"Detalls sobre l'activitat física del pacient al moment del mesurament de la temperatura.">
+				>
+				["at0059"] = <
+					text = <"Dispositiu">
+					description = <"Detalls sobre el dispositiu utilitzat per mesurar la temperatura corporal.">
+				>
+				["at0060"] = <
+					text = <"Templa">
+					description = <"La temperatura es mesura a la templa, sobre l'artèria temporal superficial.">
+				>
+				["at0061"] = <
+					text = <"Front">
+					description = <"La temperatura es mesura en el front.">
+				>
+				["at0062"] = <
+					text = <"Extensió">
+					description = <"Informació addicional requerida per a capturar el contingut local o per alinear-se amb altres models/formalismes de referència.">
+					comment = <"Per exemple: requisits locals d'informació o metadades addicionals per alinear-se amb equivalents de FHIR.">
+				>
+				["at0063"] = <
+					text = <"Comentaris">
+					description = <"Comentaris addicionals sobre el mesurament de la temperatura corporal no recollits en altres camps.">
+				>
+				["at0064"] = <
+					text = <"Part de mesurament detallada">
+					description = <"Detalls estructurats sobre la part de mesura.">
+				>
+				["at0065"] = <
+					text = <"Dia del cicle menstrual">
+					description = <"Dia actual del cicle menstrual.">
+					comment = <"Es considera que el primer dia de la menstruació és el dia 1 de cada cicle menstrual.">
+				>
+				["at0066"] = <
+					text = <"Factors de confusió">
+					description = <"Qüestions o factors addicionals que poden influir en el mesurament de la temperatura corporal, no recollits en altres camps.">
 				>
 			>
 		>
@@ -1601,7 +2827,12 @@ ontology
 	term_bindings = <
 		["LNC205"] = <
 			items = <
-				["/data[at0002]/events[at0003]/data[at0001]/items[at0004]"] = <[LNC205::8310-5]>
+				["at0004"] = <[LNC205::8310-5]>
+			>
+		>
+		["SNOMED-CT"] = <
+			items = <
+				["at0004"] = <[SNOMED-CT::386725007]>
 			>
 		>
 	>

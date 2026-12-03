@@ -1,4 +1,4 @@
-﻿archetype (adl_version=1.4; uid=b8f65a94-0b00-4917-b19d-812be664083d)
+﻿archetype (adl_version=1.4; uid=d5a7d55c-1336-436d-8cd3-cdd755e45c55)
 	openEHR-EHR-ACTION.blood_transfusion_management.v0
 
 concept
@@ -39,7 +39,6 @@ Timings related to a transfusion can be managed in one of two ways:
 			misuse = <"Not to be used to record the order for a transfusion. Use the INSTRUCTION.service_request.v1 archetype for this purpose.
 
 Not to be used to record other types of transfusions (Bone Marrow Transfusions (Transplants), Stem Cell Transfusions, Immunoglobulin Therapy, Platelet-Rich Plasma (PRP) Injections and Clotting Factor Concentrates).">
-			copyright = <"© openEHR Foundation">
 		>
 		["ca"] = <
 			language = <[ISO_639-1::ca]>
@@ -84,13 +83,12 @@ No debe utilizarse para registrar otros tipos de transfusiones (transfusiones de
 	other_contributors = <>
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Ocean Informatics">
-		["references"] = <"Derived from: <Add reference to original resource here>">
-		["original_namespace"] = <"com.oceaninformatics">
-		["original_publisher"] = <"Ocean Informatics">
-		["custodian_namespace"] = <"com.oceaninformatics">
-		["MD5-CAM-1.0.1"] = <"05BFF51774067770326ECA57CD8F6710">
-		["build_uid"] = <"8333f0d3-6588-4cb4-9c92-d10ce51e3ad4">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"02B8566D98395DCFAF364AF8AECE96BE">
+		["build_uid"] = <"1b0c88ad-4584-48dc-9d9c-40f0fe1aff8d">
 		["revision"] = <"0.0.1-alpha">
 	>
 
@@ -262,7 +260,6 @@ definition
 						}
 					}
 				}
-				reason matches { * }
 			}
 			ISM_TRANSITION[at0062] matches {    -- Blood products ordered
 				current_state matches {
@@ -278,17 +275,6 @@ definition
 							[local::at0062]    -- Blood products ordered
 						}
 					}
-				}
-				reason cardinality matches {0..*} matches {
-					DV_CODED_TEXT[at0500] occurrences matches {0..*} matches {
-						defining_code matches {
-							[local::
-							at0501, 	-- Reason one
-							at0502, 	-- Reason two
-							at0503] 	-- Reason three
-						}
-					}
-					DV_TEXT[at0504] occurrences matches {0..*} matches {*}
 				}
 			}
 			ISM_TRANSITION[at0063] matches {    -- Blood products delivered
@@ -675,26 +661,6 @@ ontology
 					text = <"Transfusion completed">
 					description = <"All blood products have been administered.">
 				>
-				["at0500"] = <
-					text = <"Reason DV Coded Text id">
-					description = <"">
-				>
-				["at0501"] = <
-					text = <"Reason One">
-					description = <"Test description of Reason 1">
-				>
-				["at0502"] = <
-					text = <"Reason Two">
-					description = <"">
-				>
-				["at0503"] = <
-					text = <"Reason Three">
-					description = <"">
-				>
-				["at0504"] = <
-					text = <"Reason Text id">
-					description = <"">
-				>
 			>
 		>
 		["ca"] = <
@@ -852,26 +818,6 @@ ontology
 					text = <"Transfusió completada">
 					description = <"*All blood products have been administered. (en)">
 				>
-				["at0500"] = <
-					text = <"Reason DV Coded Text id">
-					description = <"">
-				>
-				["at0501"] = <
-					text = <"Reason One">
-					description = <"Test description of Reason 1">
-				>
-				["at0502"] = <
-					text = <"Reason Two">
-					description = <"">
-				>
-				["at0503"] = <
-					text = <"Reason Three">
-					description = <"">
-				>
-				["at0504"] = <
-					text = <"Reason Text id">
-					description = <"">
-				>
 			>
 		>
 		["es"] = <
@@ -1028,26 +974,6 @@ ontology
 				["at0042"] = <
 					text = <"Transfusión completada">
 					description = <"Todos los productos sanguíneos han sido administrados.">
-				>
-				["at0500"] = <
-					text = <"Reason DV Coded Text id">
-					description = <"">
-				>
-				["at0501"] = <
-					text = <"Reason One">
-					description = <"Test description of Reason 1">
-				>
-				["at0502"] = <
-					text = <"Reason Two">
-					description = <"">
-				>
-				["at0503"] = <
-					text = <"Reason Three">
-					description = <"">
-				>
-				["at0504"] = <
-					text = <"Reason Text id">
-					description = <"">
 				>
 			>
 		>

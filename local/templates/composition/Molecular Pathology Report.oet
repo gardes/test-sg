@@ -23,18 +23,17 @@
         </original_author>
         <lifecycle_state>release_candidate</lifecycle_state>
         <details>
-            <purpose>Wird verwendet, um Beobachtungen und Annotationen zu den im Genom gefundenen Mutationen aus einem Sequenzierungstest zu berichten.</purpose>
+            <purpose>Used to report observations and annotations on genomic mutations found in a sequencing test.</purpose>
             <keywords>
-                <item>Report</item>
-                <item>Befund</item>
-                <item>Molekularpathologie</item>
-                <item>Variante</item>
-                <item>genetisch</item>
-                <item>genomisch</item>
-                <item>Variation</item>
-                <item>Genom</item>
+                <item>report</item>
+                <item>molecular pathology</item>
+                <item>variant</item>
+                <item>genetic</item>
+                <item>genomic</item>
+                <item>Panel sequencing</item>
+                <item>genome</item>
             </keywords>
-            <use>Zur Beschreibung der Ergebnisse einer Panelsequenzierung.</use>
+            <use>To describe the results of panel sequencing.</use>
             <copyright>© HiGHmed</copyright>
         </details>
         <other_details>
@@ -464,7 +463,7 @@
     <integrity_checks archetype_id="openEHR-EHR-COMPOSITION.report.v1"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">0734E78AB873E63EA3F0DB968243A400</digest>
+        <digest id="MD5-CAM-1.0.1">55DB2D45BC470E831EE8C905348471E4</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.case_identification.v0"
@@ -476,24 +475,24 @@
         archetype_id="openEHR-EHR-OBSERVATION.laboratory_test_result.v1"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">A5FA1F8CE467C1FEBD122596ADFF20A3</digest>
+        <digest id="MD5-CAM-1.0.1">23F3FA85E424FE7A9017D0DF173874AC</digest>
     </integrity_checks>
     <integrity_checks archetype_id="openEHR-EHR-CLUSTER.specimen.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">6F9CC8618B96F88D5CFD53540F30E5E2</digest>
+        <digest id="MD5-CAM-1.0.1">4DACCA8635A692B6DF3033631F040048</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.specimen_preparation.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">AC78AF8FA5DF83B8895D9BACCC017F90</digest>
+        <digest id="MD5-CAM-1.0.1">C90F6FADFEB1D1C3AE7A8B590EF3C854</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.genetic_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">9B5FB614F18F5C55BD29D222CC5A68B7</digest>
+        <digest id="MD5-CAM-1.0.1">C9AFDF6FF2872263ABE7668CCF9B14FB</digest>
     </integrity_checks>
     <integrity_checks archetype_id="openEHR-EHR-CLUSTER.citation.v0"
         xmlns:tem="openEHR/v1/Template"
@@ -504,77 +503,77 @@
         archetype_id="openEHR-EHR-CLUSTER.reference_sequence.v1"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">C01A2AC2538077AA4B9E53692BDEBB39</digest>
+        <digest id="MD5-CAM-1.0.1">226CDC45E67AAEC93758F110656B03FA</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.conversion_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">55D4CE2466541C4148F95FE149C38B22</digest>
+        <digest id="MD5-CAM-1.0.1">A33ED7C4C0FF867A88594D5E7BAE82EB</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.deletion_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">A3B6F567C4187FE3F3DA0B3964BCB887</digest>
+        <digest id="MD5-CAM-1.0.1">0B570897FB0ED789A124B52DE12FB298</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.copy_number_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">232DA0AEDC0BB59E6384EC1F16B85D90</digest>
+        <digest id="MD5-CAM-1.0.1">FF86DDBCB01786E7E9D2D58CB4321B1C</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.duplication_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">95CA88982ACB447CC314E417907D90F9</digest>
+        <digest id="MD5-CAM-1.0.1">569C67BBAE2FF5E994FCDCF73F90C92B</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.inversion_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">13C967156D9BD7C46A0243504C7D32BC</digest>
+        <digest id="MD5-CAM-1.0.1">B2DF05DFB90D400F2023CC7727DBD65D</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.repeated_sequence_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">9B33774858D5771480B25DD7ADA52D78</digest>
+        <digest id="MD5-CAM-1.0.1">F18AB3F10E749285867F650453734A94</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.substitution_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">CDA5DB1A18B9E9082228C170FD51911D</digest>
+        <digest id="MD5-CAM-1.0.1">38F5205AD062B15B9B2B39F91981020C</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.translocation_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">8DF39056EAEB05B3BD94CAFDDB096028</digest>
+        <digest id="MD5-CAM-1.0.1">7852F2FDDC1F75361C4C6BA00A56FD7A</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.indel_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">799BC169EFA735625D60EAA435322828</digest>
+        <digest id="MD5-CAM-1.0.1">27A0370F82AED55AC00F5665C0B0E007</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.insertion_variant.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">89420BCB010A4619CE476F89645AB248</digest>
+        <digest id="MD5-CAM-1.0.1">CCFDAF28147EE4761DFF22EAD653AD66</digest>
     </integrity_checks>
     <integrity_checks
         archetype_id="openEHR-EHR-CLUSTER.sequencing_assay.v0"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">6DB57FE3BECC443D3BCE4ED5AE054B5E</digest>
+        <digest id="MD5-CAM-1.0.1">4085C8FA38395506EC96B4C63D2A7F75</digest>
     </integrity_checks>
     <integrity_checks archetype_id="openEHR-EHR-CLUSTER.device.v1"
         xmlns:tem="openEHR/v1/Template"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="tem:ArchetypeIntegrity">
-        <digest id="MD5-CAM-1.0.1">047D9B6846E33852E914582DBB9F115B</digest>
+        <digest id="MD5-CAM-1.0.1">08C28B0330D6A5C90573D9FF66DB1AF3</digest>
     </integrity_checks>
 </template>
