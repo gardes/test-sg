@@ -14,7 +14,7 @@
         <other_details>
             <item>
                 <key>licence</key>
-                <value/>
+                <value>Modified by Playwright (CKM-T28)</value>
             </item>
             <item>
                 <key>custodian_organisation</key>
@@ -38,7 +38,7 @@
             </item>
             <item>
                 <key>build_uid</key>
-                <value>b1b6c1b0-d177-4ed6-9f82-f8209a0cec6a</value>
+                <value>dd03d514-fbe3-49a1-bb4b-b4f55b2f8809</value>
             </item>
             <item>
                 <key>MD5-CAM-1.0.1</key>
