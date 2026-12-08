@@ -26,7 +26,7 @@ Some patients with capacity to make their own decision may refuse attempted card
 			copyright = <"© openEHR Foundation">
 		>
 	>
-	lifecycle_state = <"published">
+	lifecycle_state = <"in_development">
 	other_contributors = <>
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
@@ -41,9 +41,9 @@ Leeds ePaccs team">
 		["original_namespace"] = <"com.oceaninformatics">
 		["original_publisher"] = <"Ocean Informatics">
 		["custodian_namespace"] = <"com.oceaninformatics">
-		["MD5-CAM-1.0.1"] = <"3E2432FCE7F751699AAAE28FB725DF44">
-		["build_uid"] = <"ff8997b7-6bf2-4f5e-b6d6-070c49f8c8c5">
-		["revision"] = <"1.0.0">
+		["MD5-CAM-1.0.1"] = <"F6C1ED0208DBEBE2CDBC5CA1DBFB2DE1">
+		["build_uid"] = <"6c605002-5524-44b8-92f0-ea283d3081c5">
+		["revision"] = <"1.0.1-alpha">
 	>
 
 definition
